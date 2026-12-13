@@ -270,12 +270,17 @@ function init() {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  let lastW = 0, lastH = 0;
   function resize() {
     const w = window.innerWidth, h = window.innerHeight;
+    // No celular a barra de endereço muda a altura ao rolar/abrir menu: ignora para não piscar
+    if (w === lastW && Math.abs(h - lastH) < 220 && matchMedia('(pointer: coarse)').matches) return;
+    lastW = w; lastH = h;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     if (variant === 'neural' || variant === 'helix' || variant === 'globe') root.position.x = w > 1000 ? (variant === 'helix' ? 3 : 2.5) : 0;
+    renderer.render(scene, camera); // redesenha já, sem quadro vazio
   }
   window.addEventListener('resize', resize);
   resize();

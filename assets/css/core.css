@@ -73,7 +73,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* ---------------- palco 3D ---------------- */
 #scene3d {
-  position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none;
+  position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none;
   opacity: 0; transition: opacity 1.6s var(--ease);
 }
 .scene-ready #scene3d { opacity: 1; }
@@ -240,7 +240,7 @@ em.serif, .serif { font-family: 'Instrument Serif', Georgia, serif; font-style: 
 html.lang-switching [data-i18n] { opacity: .2; filter: blur(3px); }
 [data-i18n] { transition: opacity .18s, filter .18s; }
 
-.menu-btn { display: none; align-items: center; gap: .6rem; height: 40px; padding: 0 .9rem; border-radius: 999px; border: 1px solid var(--line-hi); font-size: .85rem; }
+.menu-btn { -webkit-tap-highlight-color: transparent; display: none; align-items: center; gap: .6rem; height: 40px; padding: 0 .9rem; border-radius: 999px; border: 1px solid var(--line-hi); font-size: .85rem; }
 .menu-lines { width: 18px; height: 10px; position: relative; }
 .menu-lines::before, .menu-lines::after { content: ''; position: absolute; left: 0; right: 0; height: 1.5px; background: currentColor; border-radius: 2px; transition: transform .45s var(--ease), top .45s var(--ease); }
 .menu-lines::before { top: 1px; } .menu-lines::after { top: 7px; }
@@ -263,7 +263,7 @@ html.lang-switching [data-i18n] { opacity: .2; filter: blur(3px); }
 .mobile-panel ol a[aria-current="page"] { color: var(--accent); }
 .menu-open .mobile-panel ol a { opacity: 1; transform: none; transition-delay: calc(.08s + var(--i) * .04s); }
 .mobile-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
-.menu-open { overflow: hidden; }
+/* Sem overflow:hidden no html: no celular ele mexe a barra de endereço e a tela pisca */
 
 @media (max-width: 1000px) {
   .nav-links, .nav-cta { display: none; }

@@ -222,11 +222,14 @@
   function initMenu() {
     const btn = document.querySelector('.menu-btn'), panel = document.getElementById('mobile-panel');
     if (!btn || !panel) return;
+    const coarse = matchMedia('(pointer: coarse)').matches;
+    // Trava a rolagem de fundo no toque sem mexer no overflow da página
+    panel.addEventListener('touchmove', e => { if (panel.scrollHeight <= panel.clientHeight) e.preventDefault(); }, { passive: false });
     const set = open => {
       btn.setAttribute('aria-expanded', String(open));
       doc.classList.toggle('menu-open', open);
       const tx = btn.querySelector('.menu-text'); if (tx) tx.textContent = t(open ? 'nav.close' : 'nav.menu');
-      if (window.__lenis) open ? window.__lenis.stop() : window.__lenis.start();
+      if (window.__lenis && !coarse) open ? window.__lenis.stop() : window.__lenis.start();
       if (!open) { const h = document.querySelector('.site-header'); h && h.classList.remove('hide'); }
     };
     btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
