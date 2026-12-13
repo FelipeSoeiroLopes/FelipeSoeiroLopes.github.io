@@ -226,12 +226,14 @@
     // Trava a rolagem de fundo no toque sem mexer no overflow da página
     panel.addEventListener('touchmove', e => { if (panel.scrollHeight <= panel.clientHeight) e.preventDefault(); }, { passive: false });
     const set = open => {
+      panel.inert = !open; panel.setAttribute('aria-hidden', String(!open));
       btn.setAttribute('aria-expanded', String(open));
       doc.classList.toggle('menu-open', open);
       const tx = btn.querySelector('.menu-text'); if (tx) tx.textContent = t(open ? 'nav.close' : 'nav.menu');
       if (window.__lenis && !coarse) open ? window.__lenis.stop() : window.__lenis.start();
       if (!open) { const h = document.querySelector('.site-header'); h && h.classList.remove('hide'); }
     };
+    panel.inert = true; panel.setAttribute('aria-hidden', 'true');
     btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
     panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => set(false)));
     addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
@@ -365,7 +367,7 @@
       const words = el.querySelectorAll('.wi');
       const hero = el.closest('[data-hero]');
       gsap.fromTo(words, { y: 0, yPercent: 110, rotate: 4 }, {
-        yPercent: 0, rotate: 0, duration: 1.1, ease: 'expo.out', stagger: 0.06, delay: hero ? 0.25 : 0,
+        yPercent: 0, rotate: 0, clearProps: 'transform', duration: 1.1, ease: 'expo.out', stagger: 0.06, delay: hero ? 0.25 : 0,
         scrollTrigger: hero ? null : { trigger: el, start: 'top 85%' }
       });
     });

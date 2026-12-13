@@ -132,7 +132,7 @@ main { overflow-x: clip; }
 em.serif, .serif { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 /* palavras divididas por [data-split] */
 .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
-.wi { display: inline-block; will-change: transform; }
+.wi { display: inline-block; }
 
 /* ---------------- botões ---------------- */
 .btn {
@@ -252,11 +252,12 @@ html.lang-switching [data-i18n] { opacity: .2; filter: blur(3px); }
   display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
   /* Só opacity/transform: animação na GPU, sem blur recalculado a cada quadro (tremia no celular) */
   background: radial-gradient(120% 60% at 100% 0%, rgba(124,92,255,.14), transparent 60%), #06070c;
-  opacity: 0; visibility: hidden; pointer-events: none;
-  transition: opacity .3s ease, visibility 0s .3s;
+  /* Fica sempre composto (só opacity 0): abrir não aloca uma camada nova de tela cheia na GPU */
+  opacity: 0; pointer-events: none; will-change: opacity;
+  transition: opacity .3s ease;
   overscroll-behavior: contain;
 }
-.menu-open .mobile-panel { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .3s ease, visibility 0s; }
+.menu-open .mobile-panel { opacity: 1; pointer-events: auto; }
 .mobile-panel ol { display: grid; gap: .2rem; }
 .mobile-panel ol a { display: flex; align-items: baseline; gap: 1rem; padding: .55rem 0; font-family: var(--font-display); font-size: clamp(2rem, 9vw, 3rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(24px); transition: opacity .3s, transform .45s var(--ease); transition-delay: 0s; }
 .mobile-panel ol a .mono { font-size: .8rem; color: var(--accent); letter-spacing: .1em; }
@@ -339,6 +340,7 @@ html.anim [data-split] .wi { transform: translateY(110%); }
 @media (max-width: 1000px), (pointer: coarse) {
   *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
   .site-header.scrolled .nav, .menu-open .nav { background: rgba(9, 11, 18, .94); }
-  .grain { animation: none; inset: 0; }
+  .grain { display: none; }
   .cursor-glow { display: none; }
 }
+@media (min-width: 1001px) { .mobile-panel { display: none; } }
