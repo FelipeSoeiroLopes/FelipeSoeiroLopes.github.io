@@ -288,7 +288,7 @@ function init() {
 
   function frame() {
     requestAnimationFrame(frame);
-    if (!running || !visible) return;
+    if (!running || !visible || document.documentElement.classList.contains('menu-open')) return;
     const dt = Math.min(clock.getDelta(), 0.05);
     uniforms.uTime.value += dt * (reduce ? 0.4 : 1);
     mouse.lerp(target, 0.05);

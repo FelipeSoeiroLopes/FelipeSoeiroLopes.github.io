@@ -227,6 +227,7 @@
       doc.classList.toggle('menu-open', open);
       const tx = btn.querySelector('.menu-text'); if (tx) tx.textContent = t(open ? 'nav.close' : 'nav.menu');
       if (window.__lenis) open ? window.__lenis.stop() : window.__lenis.start();
+      if (!open) { const h = document.querySelector('.site-header'); h && h.classList.remove('hide'); }
     };
     btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
     panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => set(false)));

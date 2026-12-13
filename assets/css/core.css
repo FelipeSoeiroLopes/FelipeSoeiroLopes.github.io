@@ -211,9 +211,11 @@ em.serif, .serif { font-family: 'Instrument Serif', Georgia, serif; font-style: 
 ============================================================ */
 .site-header { position: fixed; inset: 0 0 auto; z-index: 100; padding: 14px var(--gutter); transition: transform .5s var(--ease); }
 .site-header.hide { transform: translateY(-110%); }
+.menu-open .site-header { transform: none; }
+.menu-open .grain, .menu-open .marquee-track { animation-play-state: paused; }
 .nav {
   max-width: var(--container); margin-inline: auto; height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 0 .5rem 0 .9rem; border-radius: 999px; border: 1px solid transparent; transition: background .4s, border-color .4s, backdrop-filter .4s;
+  padding: 0 .5rem 0 .9rem; border-radius: 999px; border: 1px solid transparent; transition: background .4s, border-color .4s;
 }
 .site-header.scrolled .nav, .menu-open .nav { background: rgba(9, 11, 18, .72); border-color: var(--line); backdrop-filter: blur(20px) saturate(150%); -webkit-backdrop-filter: blur(20px) saturate(150%); }
 .brand { display: flex; align-items: center; gap: .7rem; }
@@ -248,16 +250,18 @@ html.lang-switching [data-i18n] { opacity: .2; filter: blur(3px); }
 .mobile-panel {
   position: fixed; inset: 0; z-index: 90; padding: calc(var(--header-h) + 2rem) var(--gutter) 2rem;
   display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
-  background: rgba(5,6,10,.94); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
-  clip-path: circle(0% at calc(100% - 50px) 44px); visibility: hidden;
-  transition: clip-path .8s var(--ease), visibility 0s .8s;
+  /* Só opacity/transform: animação na GPU, sem blur recalculado a cada quadro (tremia no celular) */
+  background: radial-gradient(120% 60% at 100% 0%, rgba(124,92,255,.14), transparent 60%), #06070c;
+  opacity: 0; transform: translateY(-12px); visibility: hidden; pointer-events: none;
+  transition: opacity .35s ease, transform .45s var(--ease), visibility 0s .45s;
+  overscroll-behavior: contain;
 }
-.menu-open .mobile-panel { clip-path: circle(150% at calc(100% - 50px) 44px); visibility: visible; transition: clip-path .8s var(--ease), visibility 0s; }
+.menu-open .mobile-panel { opacity: 1; transform: none; visibility: visible; pointer-events: auto; transition: opacity .35s ease, transform .45s var(--ease), visibility 0s; }
 .mobile-panel ol { display: grid; gap: .2rem; }
-.mobile-panel ol a { display: flex; align-items: baseline; gap: 1rem; padding: .55rem 0; font-family: var(--font-display); font-size: clamp(2rem, 9vw, 3rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(24px); transition: opacity .5s, transform .6s var(--ease); transition-delay: 0s; }
+.mobile-panel ol a { display: flex; align-items: baseline; gap: 1rem; padding: .55rem 0; font-family: var(--font-display); font-size: clamp(2rem, 9vw, 3rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(24px); transition: opacity .3s, transform .45s var(--ease); transition-delay: 0s; }
 .mobile-panel ol a .mono { font-size: .8rem; color: var(--accent); letter-spacing: .1em; }
 .mobile-panel ol a[aria-current="page"] { color: var(--accent); }
-.menu-open .mobile-panel ol a { opacity: 1; transform: none; transition-delay: calc(.15s + var(--i) * .05s); }
+.menu-open .mobile-panel ol a { opacity: 1; transform: none; transition-delay: calc(.08s + var(--i) * .04s); }
 .mobile-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
 .menu-open { overflow: hidden; }
 
