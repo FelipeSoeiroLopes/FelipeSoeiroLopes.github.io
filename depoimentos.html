@@ -3,176 +3,265 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Depoimentos · Felipe Soeiro Lopes</title>
-    <meta name="description" content="Recomendações de líderes, mentores e professores sobre Felipe Soeiro Lopes." />
+    <title>Recomendações · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA</title>
+    <meta name="description" content="8 recomendações públicas no LinkedIn sobre Felipe Soeiro Lopes, Desenvolvedor Full Stack e RPA com foco em IA: gestores, colegas, mentores e professores destacam entrega de resultados, programação, aprendizado rápido e trabalho em equipe." />
     <meta name="author" content="Felipe Soeiro Lopes" />
-    <meta name="theme-color" content="#04060c" />
+    <meta name="theme-color" content="#05060a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Depoimentos | Felipe Soeiro Lopes" />
-    <meta property="og:description" content="Recomendações de líderes, mentores e professores sobre Felipe Soeiro Lopes." />
+    <meta property="og:title" content="Recomendações · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA" />
+    <meta property="og:description" content="8 recomendações públicas no LinkedIn: gestores, colegas, mentores e professores sobre Felipe Soeiro Lopes." />
     <meta property="og:image" content="https://felipesoeirolopes.github.io/images/felipe-foto.jpg" />
     <meta property="og:url" content="https://felipesoeirolopes.github.io/depoimentos.html" />
     <meta property="og:locale" content="pt_BR" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/png" href="images/felpsdevsemfundo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/core.css" />
+    <link rel="stylesheet" href="assets/css/depoimentos.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="backdrop" aria-hidden="true"><span class="aurora aurora-1"></span><span class="aurora aurora-2"></span><span class="aurora aurora-3"></span></div>
+  <body data-page="depoimentos">
+    <canvas id="scene3d" data-scene="constellation" aria-hidden="true"></canvas>
+    <div class="stage-vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="brand">
-          <button class="brand-logo" id="logoSecreta" type="button" aria-label="Abrir FelpsDev Arcade (easter egg)" title="FelpsDev Arcade">
-            <img src="images/felpsdevsemfundo.png" alt="" width="40" height="40" />
-          </button>
-          <a class="brand-text" href="index.html">
-            <strong>Felipe Lopes<span aria-hidden="true">.</span></strong>
-            <small>RPA · FULL STACK · IA</small>
-          </a>
-        </div>
-        <ul class="nav-links">
-            <li class="nav-indicator" role="presentation" aria-hidden="true"></li>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="formacoes.html">Formações</a></li>
-            <li><a href="experiencia.html">Experiências</a></li>
-            <li><a href="depoimentos.html" aria-current="page">Depoimentos</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="contato.html">Vamos conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel"><span class="menu-text">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-      </nav>
-    </header>
-
-    <div class="mobile-panel" id="mobile-panel">
-      <ol>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="formacoes.html">Formações</a></li>
-          <li><a href="experiencia.html">Experiências</a></li>
-          <li><a href="depoimentos.html" aria-current="page">Depoimentos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-      </ol>
-      <div class="mobile-foot">
-        <div class="cv-menu">
-              <button class="btn btn-ghost btn-down cv-toggle" type="button" aria-expanded="false" aria-haspopup="dialog">Baixar currículo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-            </div>
-        <div class="socials">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-      </div>
-    </div>
+    <header data-site-header></header>
 
     <main id="conteudo">
-      <section class="page-hero">
+      <section class="page-hero dep-hero" data-hero>
         <div class="container">
-          <span class="eyebrow" data-intro>Recomendações</span>
-          <h1 class="h-page">O que dizem <em>sobre mim.</em></h1>
-          <p class="lead" data-intro>Recomendações de líderes, mentores e professores que acompanharam de perto a minha trajetória.</p>
-          <div class="page-meta" data-intro><span class="chip"><span class="stars" aria-hidden="true">★★★★★</span>5 recomendações</span><span class="chip">Publicadas no LinkedIn</span></div>
+          <span class="index-mark" data-reveal>05 / 06</span>
+          <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Recomendações</span>
+          <h1 class="display" data-split data-i18n="hero.title">O que dizem <em class="serif">sobre mim</em>.</h1>
+          <p class="lead" data-reveal data-delay=".1" data-i18n="hero.lead">8 recomendações públicas no LinkedIn, de quem acompanhou meu trabalho de perto: três gestores diretos, um desenvolvedor sênior, dois mentores e dois professores da graduação em ADS.</p>
+          <div class="chips" data-reveal data-delay=".2">
+            <span class="chip"><span class="dot-live" aria-hidden="true"></span><span data-i18n="hero.chip1">8 recomendações</span></span>
+            <span class="chip" data-i18n="hero.chip2">Publicadas no LinkedIn</span>
+          </div>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <!-- DESTAQUE EDITORIAL -->
+      <section class="section-tight feature-wrap" aria-label="Depoimento em destaque" data-i18n-attr="aria-label:feature.label">
         <div class="container">
-          <div class="quotes">
-            <figure class="card quote is-featured" data-reveal>
-              <span class="quote-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6 6.6 3.8 9.6 3.8 13.6V19h6.4v-6.2H7.1c.1-2.5 1.4-4.3 3.6-5.4L9.6 5zm10 0C16 6.6 13.8 9.6 13.8 13.6V19h6.4v-6.2h-3.1c.1-2.5 1.4-4.3 3.6-5.4L19.6 5z"/></svg></span>
-              <blockquote><p>A disciplina e ambição do Felipe é incrível! Com certeza terá uma carreira brilhante pela frente, sempre curioso e interessado em fazer acontecer!</p></blockquote>
-              <figcaption class="quote-author"><span class="initials" aria-hidden="true">AC</span><span><strong>Antoine Curti</strong><span>Mentor · CEO da Nowle</span></span></figcaption>
+          <figure class="feature" data-reveal>
+            <span class="feature-mark serif" aria-hidden="true">“</span>
+            <blockquote class="feature-quote serif">
+              <p data-i18n="q1.text">A disciplina e ambição do Felipe é incrível! Com certeza terá uma carreira brilhante pela frente, sempre curioso e interessado em fazer acontecer!</p>
+            </blockquote>
+            <figcaption class="author author-lg">
+              <span class="avatar" style="--g1:#7df9c2; --g2:#3aa5ff" aria-hidden="true">AC</span>
+              <span class="author-meta"><strong>Antoine Curti</strong><span data-i18n="q1.role">Mentor · CEO da Nowle</span><span class="author-rel" data-i18n="q1.rel">Relação: mentor do Felipe</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FRASES EM MOVIMENTO -->
+      <div class="phrases" aria-hidden="true">
+        <div class="marquee">
+          <div class="marquee-track">
+            <span data-i18n="ph.1">nunca se contenta com o básico</span><i>✦</i>
+            <span data-i18n="ph.2">confiável e dedicada</span><i>✦</i>
+            <span data-i18n="ph.3">comprometido, proativo</span><i>✦</i>
+            <span data-i18n="ph.4">soluções práticas e eficientes</span><i>✦</i>
+            <span data-i18n="ph.5">vontade incansável de evoluir</span><i>✦</i>
+            <span data-i18n="ph.1">nunca se contenta com o básico</span><i>✦</i>
+            <span data-i18n="ph.2">confiável e dedicada</span><i>✦</i>
+            <span data-i18n="ph.3">comprometido, proativo</span><i>✦</i>
+            <span data-i18n="ph.4">soluções práticas e eficientes</span><i>✦</i>
+            <span data-i18n="ph.5">vontade incansável de evoluir</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEMAIS DEPOIMENTOS -->
+      <section class="section" aria-labelledby="voices-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-reveal data-i18n="voices.eyebrow">Mais vozes</span>
+            <h2 class="h1" id="voices-title" data-split data-i18n="voices.title">Do trabalho à <em class="serif">sala de aula</em>.</h2>
+          </div>
+
+          <div class="voices">
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.dedication">Dedicação</span><span class="chip" data-i18n="tag.initiative">Iniciativa</span><span class="chip" data-i18n="tag.team">Trabalho em equipe</span></p>
+              <blockquote><p data-i18n="q6.p1">Tive a oportunidade de ser gestora do Felipe Soeiro em um dos projetos em que atuei. O que mais me marcou foi a <strong class="hl">disposição dele no dia a dia da operação</strong>. Sempre que surgia uma demanda, o Felipe procurava entender o que precisava ser feito e se colocava à disposição para ajudar.</p><p data-i18n="q6.p2">Foi muito bom acompanhar de perto o trabalho do Felipe e contar com a parceria dele. Recomendo o Felipe pela <strong class="hl">dedicação, pela iniciativa e pela forma como colabora com a equipe</strong>.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#7df9c2; --g2:#ffb86b" aria-hidden="true">EC</span>
+                <span class="author-meta"><strong>Érika Costa</strong><span data-i18n="q6.role">Coordenadora de Operações de TI</span><span class="author-rel" data-i18n="q6.rel">Relação: gestora direta do Felipe em um projeto (2026)</span></span>
+              </figcaption>
             </figure>
-            <figure class="card quote" data-reveal>
-              <span class="quote-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6 6.6 3.8 9.6 3.8 13.6V19h6.4v-6.2H7.1c.1-2.5 1.4-4.3 3.6-5.4L9.6 5zm10 0C16 6.6 13.8 9.6 13.8 13.6V19h6.4v-6.2h-3.1c.1-2.5 1.4-4.3 3.6-5.4L19.6 5z"/></svg></span>
-              <blockquote><p>Tive a oportunidade de trabalhar com o Felipe na Simpar e pude acompanhar de perto sua evolução profissional. Sempre demonstrou muito esforço, dedicação e vontade de aprender, evoluindo bastante tecnicamente ao longo do período em que trabalhamos juntos. É um profissional comprometido, proativo e que busca constantemente melhorar seus conhecimentos e entregar resultados de qualidade.</p></blockquote>
-              <figcaption class="quote-author"><span class="initials" aria-hidden="true">LL</span><span><strong>Lucas Lima</strong><span>Desenvolvedor Sênior · SIMPAR</span></span></figcaption>
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.problem">Resolução de problemas</span><span class="chip" data-i18n="tag.delivery">Entrega de resultados</span><span class="chip" data-i18n="tag.team">Trabalho em equipe</span></p>
+              <blockquote><p data-i18n="q7.p1">É com grande satisfação que recomendo Felipe Soeiro Lopes para oportunidades futuras. Durante o período em que trabalhei com Felipe Soeiro Lopes, pude observar de perto sua <strong class="hl">dedicação, competência técnica e compromisso com a excelência profissional</strong>.</p><p data-i18n="q7.p2">Felipe Soeiro Lopes desempenhou um papel fundamental nas atividades dedicadas a seu respeito, demonstrando habilidades específicas, como <strong class="hl">análise crítica, resolução de problemas, gestão de prazos</strong>. Sua capacidade de gerar impacto positivo na operação, trouxe resultados significativos, contribuindo diretamente para o sucesso de nossa equipe.</p><p data-i18n="q7.p3">Além de suas habilidades técnicas, o mesmo se destaca por sua ética de trabalho, proatividade e capacidade de trabalhar em equipe, sempre promovendo um ambiente colaborativo e positivo. Sua característica pessoal relevante, como resiliência ou atenção aos detalhes foi essencial para superar desafios e alcançar metas condicionais.</p><p data-i18n="q7.p4">Recomendo fortemente Felipe Soeiro Lopes para qualquer oportunidade que exija um profissional comprometido, competente e inovador. Tenho plena confiança de que ele será um ativo positivo para sua organização.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#3aa5ff; --g2:#7df9c2" aria-hidden="true">GS</span>
+                <span class="author-meta"><strong>Gustavo Santos Rodrigues</strong><span data-i18n="q7.role">Coordenador de Service Desk · TIVIT</span><span class="author-rel" data-i18n="q7.rel">Relação: supervisor direto do Felipe (2024)</span></span>
+              </figcaption>
             </figure>
-            <figure class="card quote" data-reveal>
-              <span class="quote-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6 6.6 3.8 9.6 3.8 13.6V19h6.4v-6.2H7.1c.1-2.5 1.4-4.3 3.6-5.4L9.6 5zm10 0C16 6.6 13.8 9.6 13.8 13.6V19h6.4v-6.2h-3.1c.1-2.5 1.4-4.3 3.6-5.4L19.6 5z"/></svg></span>
-              <blockquote><p>Trabalhar com o Felipe Soeiro é sempre muito bom. Ele é uma pessoa confiável e dedicada, que faz a diferença no time. Tem grande habilidade em programação e domina o uso do Cursor, sempre trazendo soluções práticas e eficientes para os desafios. É alguém com quem você pode contar para entregar resultados e colaborar de forma positiva. Recomendo para qualquer projeto que ele queira assumir.</p></blockquote>
-              <figcaption class="quote-author"><span class="initials" aria-hidden="true">OM</span><span><strong>Otavio Muraro</strong><span>Coordenador de TI</span></span></figcaption>
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.delivery">Entrega de resultados</span><span class="chip" data-i18n="tag.growth">Evolução técnica</span><span class="chip" data-i18n="tag.proactive">Proatividade</span></p>
+              <blockquote><p data-i18n="q2.text">Tive a oportunidade de trabalhar com o Felipe na Simpar e pude acompanhar de perto sua evolução profissional. Sempre demonstrou muito esforço, dedicação e vontade de aprender, <strong class="hl">evoluindo bastante tecnicamente</strong> ao longo do período em que trabalhamos juntos. É um profissional <strong class="hl">comprometido, proativo</strong> e que busca constantemente melhorar seus conhecimentos e <strong class="hl">entregar resultados de qualidade</strong>.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#8e7cff; --g2:#ff7ab6" aria-hidden="true">LL</span>
+                <span class="author-meta"><strong>Lucas Lima</strong><span data-i18n="q2.role">Desenvolvedor Sênior · SIMPAR</span><span class="author-rel" data-i18n="q2.rel">Relação: desenvolvedor sênior que trabalhou com o Felipe na Simpar</span></span>
+              </figcaption>
             </figure>
-            <figure class="card quote" data-reveal>
-              <span class="quote-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6 6.6 3.8 9.6 3.8 13.6V19h6.4v-6.2H7.1c.1-2.5 1.4-4.3 3.6-5.4L9.6 5zm10 0C16 6.6 13.8 9.6 13.8 13.6V19h6.4v-6.2h-3.1c.1-2.5 1.4-4.3 3.6-5.4L19.6 5z"/></svg></span>
-              <blockquote><p>Tive a oportunidade de lecionar para o Felipe Soeiro no curso de graduação em ADS e o Felipe sempre foi um aluno curioso, nunca se contenta com o básico, sempre motivado a alcançar a melhora de si mesmo para entender o que o mercado está pedindo e se dedicar em aprimorar seus conhecimentos nas tecnologias que o levarão à oportunidade que busca: ingressar no setor de desenvolvimento de software. Sempre fazia perguntas e pesquisas, porque quer mais do que aprender — quer se superar. Busca entender o que o mercado exige para ser um profissional diferenciado. Essa inquietação, essa vontade incansável de evoluir, faz dele um exemplo para qualquer colega e uma promessa como um excelente profissional para o futuro na área da tecnologia.</p></blockquote>
-              <figcaption class="quote-author"><span class="initials" aria-hidden="true">IP</span><span><strong>Prof. Isral Pinheiro</strong><span>Professor · Curso de ADS</span></span></figcaption>
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.delivery">Entrega de resultados</span><span class="chip" data-i18n="tag.coding">Programação</span><span class="chip" data-i18n="tag.team">Trabalho em equipe</span></p>
+              <blockquote><p data-i18n="q3.text">Trabalhar com o Felipe Soeiro é sempre muito bom. Ele é uma pessoa confiável e dedicada, que <strong class="hl">faz a diferença no time</strong>. Tem <strong class="hl">grande habilidade em programação</strong> e domina o uso do Cursor, sempre trazendo <strong class="hl">soluções práticas e eficientes</strong> para os desafios. É alguém com quem você pode contar para <strong class="hl">entregar resultados</strong> e colaborar de forma positiva. Recomendo para qualquer projeto que ele queira assumir.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#ffb86b; --g2:#ff6b8b" aria-hidden="true">OM</span>
+                <span class="author-meta"><strong>Otavio Muraro Neto</strong><span data-i18n="q3.role">Gerente de TI · ex-Coordenador na SIMPAR</span><span class="author-rel" data-i18n="q3.rel">Relação: gestor do Felipe no Service Desk da SIMPAR</span></span>
+              </figcaption>
             </figure>
-            <figure class="card quote" data-reveal>
-              <span class="quote-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 5C6 6.6 3.8 9.6 3.8 13.6V19h6.4v-6.2H7.1c.1-2.5 1.4-4.3 3.6-5.4L9.6 5zm10 0C16 6.6 13.8 9.6 13.8 13.6V19h6.4v-6.2h-3.1c.1-2.5 1.4-4.3 3.6-5.4L19.6 5z"/></svg></span>
-              <blockquote><p>Tenho o prazer de recomendar Felipe Soeiro, aluno que tive a oportunidade de acompanhar durante o primeiro semestre do curso de Análise e Desenvolvimento de Sistemas, na disciplina de Redes e Segurança. Desde o início, Felipe se destacou pela proatividade nas aulas, pela participação ativa e pelo interesse genuíno em buscar conhecimento além do conteúdo apresentado, explorando temas de forma autônoma. Sua curiosidade e dedicação foram evidentes não apenas nas discussões em sala, mas também na oportunidade que agarrou ainda no primeiro semestre, ao iniciar um estágio na área de tecnologia.</p><p>Agora, no terceiro semestre, Felipe segue demonstrando evolução e um claro potencial para se destacar como desenvolvedor – uma meta que ele persegue com determinação. Ele possui uma combinação valiosa de habilidades técnicas, iniciativa e vontade de aprender, qualidades essenciais para o sucesso na área de tecnologia. Recomendo Felipe com entusiasmo para oportunidades que valorizem seu esforço, sua capacidade de crescimento e seu comprometimento em desenvolver soluções inovadoras. Desejo a ele muito sucesso nesta jornada!</p></blockquote>
-              <figcaption class="quote-author"><span class="initials" aria-hidden="true">OA</span><span><strong>Prof. Oscar Alves</strong><span>Professor · Curso de ADS</span></span></figcaption>
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.collab">Colaboração</span><span class="chip" data-i18n="tag.pro">Profissionalismo</span></p>
+              <blockquote><p data-i18n="q8.p1">Tenho o imenso prazer de recomendar Felipe Soeiro Lopes. Trabalhamos juntos no mesmo grupo, e posso afirmar com convicção que ele é uma pessoa <strong class="hl">extremamente empenhada e capacitada</strong>. Felipe sempre demonstra um altíssimo nível de profissionalismo e dedicação em todas as suas atividades.</p><p data-i18n="q8.p2">Sua <strong class="hl">habilidade em colaborar e oferecer suporte aos colegas</strong> é verdadeiramente notável. Em diversas ocasiões, ele me ajudou a superar desafios no trabalho, tornando nossa parceria não apenas produtiva, mas também inspiradora. Felipe possui um conhecimento profundo em sua área e está sempre disposto a compartilhar seu expertise, o que contribui significativamente para o sucesso da equipe.</p><p data-i18n="q8.p3">Recomendo Felipe sem qualquer hesitação para qualquer oportunidade que ele deseje perseguir. Ele é um verdadeiro ativo para qualquer equipe, e estou confiante de que continuará a alcançar grandes feitos em sua carreira.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#8e7cff; --g2:#5ee7ff" aria-hidden="true">BN</span>
+                <span class="author-meta"><strong>Breno De Oliveira Nogueira</strong><span data-i18n="q8.role">Analista de Infraestrutura</span><span class="author-rel" data-i18n="q8.rel">Relação: mentor do Felipe; trabalharam no mesmo grupo (2024)</span></span>
+              </figcaption>
+            </figure>
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.learning">Vontade de aprender</span><span class="chip" data-i18n="tag.drive">Busca evoluir sempre</span></p>
+              <blockquote><p data-i18n="q4.text">Tive a oportunidade de lecionar para o Felipe Soeiro no curso de graduação em ADS e o Felipe sempre foi um aluno curioso, <strong class="hl">nunca se contenta com o básico</strong>, sempre motivado a alcançar a melhora de si mesmo para entender o que o mercado está pedindo e se dedicar em aprimorar seus conhecimentos nas tecnologias que o levarão à oportunidade que busca: ingressar no setor de desenvolvimento de software. Sempre fazia perguntas e pesquisas, porque quer mais do que aprender — quer se superar. Busca entender o que o mercado exige para ser um profissional diferenciado. Essa inquietação, essa <strong class="hl">vontade incansável de evoluir</strong>, faz dele um exemplo para qualquer colega e uma promessa como um excelente profissional para o futuro na área da tecnologia.</p></blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#5ee7ff; --g2:#8e7cff" aria-hidden="true">IP</span>
+                <span class="author-meta"><strong>Prof. Israel Pinheiro</strong><span data-i18n="q4.role">Professor · Curso de ADS</span><span class="author-rel" data-i18n="q4.rel">Relação: professor do Felipe na graduação em ADS (UMC)</span></span>
+              </figcaption>
+            </figure>
+
+            <figure class="card voice" data-reveal data-tilt="3">
+              <span class="voice-mark serif" aria-hidden="true">“</span>
+              <p class="voice-tags"><span class="chip" data-i18n="tag.proactive">Proatividade</span><span class="chip" data-i18n="tag.learning">Vontade de aprender</span><span class="chip" data-i18n="tag.initiative">Iniciativa</span></p>
+              <blockquote>
+                <p data-i18n="q5.p1">Tenho o prazer de recomendar Felipe Soeiro, aluno que tive a oportunidade de acompanhar durante o primeiro semestre do curso de Análise e Desenvolvimento de Sistemas, na disciplina de Redes e Segurança. Desde o início, Felipe se destacou pela <strong class="hl">proatividade</strong> nas aulas, pela participação ativa e pelo interesse genuíno em <strong class="hl">buscar conhecimento além do conteúdo apresentado</strong>, explorando temas de forma autônoma. Sua curiosidade e dedicação foram evidentes não apenas nas discussões em sala, mas também na oportunidade que agarrou ainda no primeiro semestre, ao iniciar um estágio na área de tecnologia.</p>
+                <p data-i18n="q5.p2">Agora, no terceiro semestre, Felipe segue demonstrando evolução e um claro potencial para se destacar como desenvolvedor – uma meta que ele persegue com determinação. Ele possui uma <strong class="hl">combinação valiosa de habilidades técnicas, iniciativa e vontade de aprender</strong>, qualidades essenciais para o sucesso na área de tecnologia. Recomendo Felipe com entusiasmo para oportunidades que valorizem seu esforço, sua capacidade de crescimento e seu comprometimento em desenvolver soluções inovadoras. Desejo a ele muito sucesso nesta jornada!</p>
+              </blockquote>
+              <figcaption class="author">
+                <span class="avatar" style="--g1:#7df9c2; --g2:#8e7cff" aria-hidden="true">OA</span>
+                <span class="author-meta"><strong>Prof. Oscar Alves</strong><span data-i18n="q5.role">Professor · Curso de ADS</span><span class="author-rel" data-i18n="q5.rel">Relação: professor de Redes e Segurança na graduação em ADS (UMC)</span></span>
+              </figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <!-- CTA LINKEDIN -->
+      <section class="section flush-top">
         <div class="container">
-          <div class="card cta-band" data-reveal>
-            <span class="eyebrow">Confira você mesmo</span>
-            <h2 class="h-section" data-split>Recomendações públicas <em>no LinkedIn.</em></h2>
-            <p class="lead">Cada depoimento está publicado no meu perfil. Conecte-se comigo — e, quem sabe, o próximo depoimento seja o seu.</p>
-            <div class="btn-row"><a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" class="btn btn-primary">Ver perfil no LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+          <div class="card li-cta" data-reveal>
+            <div class="li-copy">
+              <span class="eyebrow" data-i18n="cta.eyebrow">Confira você mesmo</span>
+              <h2 class="h1" data-i18n="cta.title">Recomendações públicas <em class="serif">no LinkedIn</em>.</h2>
+              <p class="lead" data-i18n="cta.lead">Cada depoimento está publicado no meu perfil. Conecte-se comigo e, quem sabe, o próximo seja o seu.</p>
+            </div>
+            <div class="btn-row">
+              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><span data-i18n="cta.btn">Ver perfil no LinkedIn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-big">
-          <h2>Tem um problema difícil? <em>Me conta.</em></h2>
-          <a class="btn btn-primary" href="contato.html">Falar comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-        <div class="footer-grid">
-          <div>
-            <h4>Felipe Soeiro Lopes</h4>
-            <p>Desenvolvedor de IA, RPA e Full Stack. Agentes de IA, automação e dados transformando a forma de trabalhar.</p>
-            <div class="socials" style="margin-top:1.4rem">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-          </div>
-          <div>
-            <h4>Navegação</h4>
-            <nav class="footer-links" aria-label="Rodapé">
-              <a href="index.html">Início</a>
-              <a href="projetos.html">Projetos</a>
-              <a href="formacoes.html">Formações</a>
-              <a href="experiencia.html">Experiências</a>
-              <a href="depoimentos.html">Depoimentos</a>
-              <a href="contato.html">Contato</a>
-            </nav>
-          </div>
-          <div>
-            <h4>Contato</h4>
-            <div class="footer-links">
-              <a href="mailto:felipesoeiro.contato@outlook.com.br">E-mail</a>
-              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://wa.me/5511955558936" target="_blank" rel="noopener">WhatsApp</a>
-              <a href="path/CV_FELIPESLOPES.pdf" download>Currículo PT-BR (PDF)</a>
-              <a href="path/CV_FELIPESLOPES_EN.pdf" download>Resume English (PDF)</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>© 2026 Felipe Soeiro Lopes — todos os direitos reservados.</p>
-          <p>Feito à mão com HTML, CSS, JavaScript e Motion.</p>
-        </div>
-      </div>
-    </footer>
+    <footer data-site-footer></footer>
 
-    <a href="#conteudo" class="to-top" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
-
-    <script src="vendor/motion.js"></script>
-    <script src="site.js"></script>
+    <script type="application/json" id="i18n-page">
+    {
+      "pt": {
+        "meta.title": "Recomendações · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA",
+        "meta.description": "8 recomendações públicas no LinkedIn sobre Felipe Soeiro Lopes, Desenvolvedor Full Stack e RPA com foco em IA: gestores, colegas, mentores e professores destacam entrega de resultados, programação, aprendizado rápido e trabalho em equipe.",
+        "more.open": "Ler recomendação completa",
+        "more.close": "Mostrar menos"
+      },
+      "en": {
+        "meta.title": "Recommendations · Felipe Soeiro Lopes · Full Stack, RPA & AI Developer",
+        "meta.description": "8 public LinkedIn recommendations for Felipe Soeiro Lopes, Full Stack and RPA Developer focused on AI: managers, coworkers, mentors and professors on his delivery, coding skills, fast learning and teamwork.",
+        "hero.eyebrow": "Recommendations",
+        "hero.title": "What people say <em class=\"serif\">about me</em>.",
+        "hero.lead": "8 public recommendations on LinkedIn from people who saw my work up close: three direct managers, a senior developer, two mentors and two professors from my Systems Analysis and Development degree.",
+        "hero.chip1": "8 recommendations",
+        "hero.chip2": "Published on LinkedIn",
+        "feature.label": "Featured testimonial",
+        "q1.text": "Felipe's discipline and ambition are incredible! He definitely has a brilliant career ahead of him: always curious and eager to make things happen!",
+        "q1.role": "Mentor · CEO at Nowle",
+        "q1.rel": "Relationship: Felipe's mentor",
+        "ph.1": "never settles for the basics",
+        "ph.2": "reliable and dedicated",
+        "ph.3": "committed, proactive",
+        "ph.4": "practical, efficient solutions",
+        "ph.5": "a tireless drive to grow",
+        "voices.eyebrow": "More voices",
+        "voices.title": "From the office to the <em class=\"serif\">classroom</em>.",
+        "q2.text": "I had the chance to work with Felipe at Simpar and watched his professional growth up close. He always showed a lot of effort, dedication and eagerness to learn, and he <strong class=\"hl\">grew a great deal technically</strong> during the time we worked together. He's a <strong class=\"hl\">committed, proactive</strong> professional who is constantly looking to sharpen his knowledge and <strong class=\"hl\">deliver quality results</strong>.",
+        "q2.role": "Senior Developer · SIMPAR",
+        "q2.rel": "Relationship: senior developer who worked with Felipe at Simpar",
+        "q3.text": "Working with Felipe Soeiro is always great. He's reliable and dedicated, and he <strong class=\"hl\">makes a difference on the team</strong>. He's <strong class=\"hl\">a strong programmer</strong> and has really mastered Cursor, always bringing <strong class=\"hl\">practical, efficient solutions</strong> to the challenges at hand. He's someone you can count on to <strong class=\"hl\">deliver results</strong> and collaborate in a positive way. I'd recommend him for any project he decides to take on.",
+        "q3.role": "IT Manager · former Coordinator at SIMPAR",
+        "q3.rel": "Relationship: Felipe's manager on the SIMPAR Service Desk",
+        "q6.p1": "I had the chance to be Felipe Soeiro's manager on one of the projects I worked on. What stood out most was <strong class=\"hl\">his willingness in day-to-day operations</strong>. Whenever a request came up, Felipe made a point of understanding what needed to be done and stepped up to help.",
+        "q6.p2": "It was great to follow Felipe's work up close and to have him as a partner. I recommend Felipe for <strong class=\"hl\">his dedication, his initiative and the way he collaborates with the team</strong>.",
+        "q6.role": "IT Operations Coordinator",
+        "q6.rel": "Relationship: Felipe's direct manager on a project (2026)",
+        "q7.p1": "It is with great pleasure that I recommend Felipe Soeiro Lopes for future opportunities. While working with Felipe, I saw up close his <strong class=\"hl\">dedication, technical competence and commitment to professional excellence</strong>.",
+        "q7.p2": "Felipe played a key role in the work assigned to him, showing specific skills such as <strong class=\"hl\">critical thinking, problem solving and deadline management</strong>. His ability to make a positive impact on operations brought significant results and contributed directly to our team's success.",
+        "q7.p3": "Beyond his technical skills, he stands out for his work ethic, proactivity and teamwork, always fostering a collaborative and positive environment. Personal traits such as resilience and attention to detail were essential to overcoming challenges and reaching goals.",
+        "q7.p4": "I strongly recommend Felipe Soeiro Lopes for any opportunity that calls for a committed, competent and innovative professional. I am fully confident he will be a positive asset to your organization.",
+        "q7.role": "Service Desk Coordinator · TIVIT",
+        "q7.rel": "Relationship: Felipe's direct supervisor (2024)",
+        "q8.p1": "It is a great pleasure to recommend Felipe Soeiro Lopes. We worked together in the same group, and I can say with confidence that he is <strong class=\"hl\">extremely committed and capable</strong>. Felipe always shows a very high level of professionalism and dedication in everything he does.",
+        "q8.p2": "His <strong class=\"hl\">ability to collaborate and support his colleagues</strong> is truly remarkable. On several occasions he helped me overcome challenges at work, making our partnership not only productive but inspiring. Felipe has deep knowledge in his field and is always willing to share his expertise, which contributes significantly to the team's success.",
+        "q8.p3": "I recommend Felipe without hesitation for any opportunity he chooses to pursue. He is a true asset to any team, and I am confident he will keep achieving great things in his career.",
+        "q8.role": "Infrastructure Analyst",
+        "q8.rel": "Relationship: Felipe's mentor; worked in the same group (2024)",
+        "tag.dedication": "Dedication",
+        "tag.problem": "Problem solving",
+        "tag.collab": "Collaboration",
+        "tag.pro": "Professionalism",
+        "q4.text": "I had the opportunity to teach Felipe Soeiro in the Systems Analysis and Development program, and he was always a curious student who <strong class=\"hl\">never settles for the basics</strong>. He's constantly pushing himself to understand what the market is asking for and to sharpen his skills in the technologies that will lead him to the opportunity he's after: breaking into software development. He was always asking questions and digging deeper, because he wants more than to learn. He wants to outdo himself. He works to understand what the market demands from a standout professional. That restlessness, that <strong class=\"hl\">tireless drive to grow</strong>, makes him an example for any classmate and a real promise of an excellent professional in tech.",
+        "q4.role": "Professor · Systems Analysis and Development program",
+        "q4.rel": "Relationship: Felipe's professor in the Systems Analysis and Development degree (UMC)",
+        "q5.p1": "I'm pleased to recommend Felipe Soeiro, a student I followed during the first semester of the Systems Analysis and Development program, in the Networks and Security course. From day one, Felipe stood out for his <strong class=\"hl\">initiative</strong> in class, his active participation and his genuine interest in <strong class=\"hl\">going beyond the material</strong>, exploring topics on his own. His curiosity and dedication showed not only in classroom discussions but also in the opportunity he seized in his very first semester, when he landed an internship in tech.",
+        "q5.p2": "Now in his third semester, Felipe keeps growing and shows clear potential to stand out as a developer, a goal he pursues with determination. He brings <strong class=\"hl\">a valuable mix of technical skills, initiative and eagerness to learn</strong>, all essential to succeeding in tech. I enthusiastically recommend Felipe for opportunities that value his effort, his capacity to grow and his commitment to building innovative solutions. I wish him every success on this journey!",
+        "q5.role": "Professor · Systems Analysis and Development program",
+        "q5.rel": "Relationship: taught Felipe Networks and Security in the Systems Analysis and Development degree (UMC)",
+        "tag.delivery": "Delivers results",
+        "tag.growth": "Technical growth",
+        "tag.proactive": "Proactive",
+        "tag.coding": "Coding",
+        "tag.team": "Teamwork",
+        "tag.learning": "Eager to learn",
+        "tag.initiative": "Initiative",
+        "tag.drive": "Drive to grow",
+        "cta.eyebrow": "See for yourself",
+        "cta.title": "Public recommendations <em class=\"serif\">on LinkedIn</em>.",
+        "cta.lead": "Every testimonial is published on my profile. Connect with me, and maybe the next one will be yours.",
+        "cta.btn": "View LinkedIn profile",
+        "more.open": "Read full recommendation",
+        "more.close": "Show less"
+      }
+    }
+    </script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="assets/js/core.js" defer></script>
+    <script src="assets/js/depoimentos.js" defer></script>
+    <script type="module" src="assets/js/scene.min.js"></script>
   </body>
 </html>

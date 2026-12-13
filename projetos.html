@@ -3,368 +3,426 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projetos · Felipe Soeiro Lopes</title>
-    <meta name="description" content="Projetos de Felipe Soeiro Lopes em Java, JavaScript, APIs, bancos de dados e automação." />
+    <title>Projetos de IA, Machine Learning e Full Stack · Felipe Soeiro Lopes</title>
+    <meta name="description" content="Projetos de Felipe Soeiro Lopes: assistente médico com RAG, LangGraph e fine-tuning LoRA, machine learning com scikit-learn e FastAPI (pós em IA da FIAP) e sistemas em Java e MySQL. Código no GitHub." />
     <meta name="author" content="Felipe Soeiro Lopes" />
-    <meta name="theme-color" content="#04060c" />
+    <meta name="theme-color" content="#05060a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Projetos | Felipe Soeiro Lopes" />
-    <meta property="og:description" content="Projetos de Felipe Soeiro Lopes em Java, JavaScript, APIs, bancos de dados e automação." />
+    <meta property="og:title" content="Projetos de IA, Machine Learning e Full Stack | Felipe Soeiro Lopes" />
+    <meta property="og:description" content="Projetos de Felipe Soeiro Lopes: assistente médico com RAG, LangGraph e fine-tuning LoRA, machine learning com scikit-learn e FastAPI (pós em IA da FIAP) e sistemas em Java e MySQL. Código no GitHub." />
     <meta property="og:image" content="https://felipesoeirolopes.github.io/images/felipe-foto.jpg" />
     <meta property="og:url" content="https://felipesoeirolopes.github.io/projetos.html" />
     <meta property="og:locale" content="pt_BR" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/png" href="images/felpsdevsemfundo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/core.css" />
+    <link rel="stylesheet" href="assets/css/projetos.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="backdrop" aria-hidden="true"><span class="aurora aurora-1"></span><span class="aurora aurora-2"></span><span class="aurora aurora-3"></span></div>
+  <body data-page="projetos">
+    <canvas id="scene3d" data-scene="grid" aria-hidden="true"></canvas>
+    <div class="stage-vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="brand">
-          <button class="brand-logo" id="logoSecreta" type="button" aria-label="Abrir FelpsDev Arcade (easter egg)" title="FelpsDev Arcade">
-            <img src="images/felpsdevsemfundo.png" alt="" width="40" height="40" />
-          </button>
-          <a class="brand-text" href="index.html">
-            <strong>Felipe Lopes<span aria-hidden="true">.</span></strong>
-            <small>RPA · FULL STACK · IA</small>
-          </a>
-        </div>
-        <ul class="nav-links">
-            <li class="nav-indicator" role="presentation" aria-hidden="true"></li>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="projetos.html" aria-current="page">Projetos</a></li>
-            <li><a href="formacoes.html">Formações</a></li>
-            <li><a href="experiencia.html">Experiências</a></li>
-            <li><a href="depoimentos.html">Depoimentos</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="contato.html">Vamos conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel"><span class="menu-text">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-      </nav>
-    </header>
-
-    <div class="mobile-panel" id="mobile-panel">
-      <ol>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
-          <li><a href="formacoes.html">Formações</a></li>
-          <li><a href="experiencia.html">Experiências</a></li>
-          <li><a href="depoimentos.html">Depoimentos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-      </ol>
-      <div class="mobile-foot">
-        <div class="cv-menu">
-              <button class="btn btn-ghost btn-down cv-toggle" type="button" aria-expanded="false" aria-haspopup="dialog">Baixar currículo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-            </div>
-        <div class="socials">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-      </div>
-    </div>
+    <header data-site-header></header>
 
     <main id="conteudo">
-      <section class="page-hero">
+      <section class="page-hero proj-hero" data-hero>
         <div class="container">
-          <span class="eyebrow" data-intro>Portfólio</span>
-          <h1 class="h-page">Projetos que <em>saíram do papel.</em></h1>
-          <p class="lead" data-intro>Uma seleção de projetos que desenvolvi explorando IA, machine learning, back-end, front-end, bancos de dados, APIs e automação.</p>
-          
+          <span class="index-mark" data-reveal>02 / 06</span>
+          <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Projetos</span>
+          <h1 class="display" data-split data-i18n="hero.title">Projetos de <em class="serif">IA aplicada</em> e full stack.</h1>
+          <div class="proj-hero-foot">
+            <p class="lead" data-reveal data-delay=".1" data-i18n="hero.lead">Primeiro, os projetos da pós em IA da FIAP (RAG, LangGraph, fine-tuning LoRA, machine learning); depois, sistemas em Java e web. Cada card mostra problema, solução, stack e resultado. Os agentes de IA e as automações RPA que entrego na Samsung SDS são de clientes e estão descritos em <a href="experiencia.html">Experiência</a>.</p>
+            <dl class="proj-stats" data-reveal="stagger">
+              <div><dt class="sr-only" data-i18n="hero.stat1">projetos em exibição</dt><dd><span class="stat-n" data-count="13">13</span><span class="stat-l" aria-hidden="true" data-i18n="hero.stat1">projetos em exibição</span></dd></div>
+              <div><dt class="sr-only" data-i18n="hero.stat2">projetos de IA (FIAP)</dt><dd><span class="stat-n" data-count="3">3</span><span class="stat-l" aria-hidden="true" data-i18n="hero.stat2">projetos de IA (FIAP)</span></dd></div>
+              <div><dt class="sr-only" data-i18n="hero.stat3">testes automatizados no projeto de rotas</dt><dd><span class="stat-n" data-count="62">62</span><span class="stat-l" aria-hidden="true" data-i18n="hero.stat3">testes automatizados no projeto de rotas</span></dd></div>
+            </dl>
+          </div>
+          <span class="scroll-cue" data-reveal data-delay=".3"><i></i><span data-i18n="hero.cue">Role para ver</span></span>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <section class="section proj-list" aria-labelledby="list-title">
         <div class="container">
-          <div class="filters" role="group" aria-label="Filtrar projetos por categoria">
-            <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button>
-            <button class="filter" type="button" data-filter="ia" aria-pressed="false">IA</button>
-            <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
-            <button class="filter" type="button" data-filter="java" aria-pressed="false">Java</button>
-            <button class="filter" type="button" data-filter="api" aria-pressed="false">API</button>
-            <button class="filter" type="button" data-filter="dados" aria-pressed="false">Dados</button>
+          <div class="proj-list-head">
+            <div class="section-head">
+              <span class="eyebrow" data-reveal data-i18n="list.eyebrow">Destaques</span>
+              <h2 class="h2" id="list-title" data-split data-i18n="list.title">IA primeiro, <em class="serif">filtrado</em> do seu jeito.</h2>
+            </div>
+            <div class="filters" role="group" data-i18n-attr="aria-label:filter.label" aria-label="Filtrar projetos por categoria" data-reveal>
+              <button class="filter" type="button" data-filter="todos" aria-pressed="true"><span data-i18n="filter.todos">Todos</span><sup class="mono">13</sup></button>
+              <button class="filter" type="button" data-filter="ia" aria-pressed="false"><span data-i18n="filter.ia">IA</span><sup class="mono">03</sup></button>
+              <button class="filter" type="button" data-filter="web" aria-pressed="false"><span data-i18n="filter.web">Web</span><sup class="mono">08</sup></button>
+              <button class="filter" type="button" data-filter="java" aria-pressed="false"><span data-i18n="filter.java">Java</span><sup class="mono">03</sup></button>
+              <button class="filter" type="button" data-filter="api" aria-pressed="false"><span data-i18n="filter.api">API</span><sup class="mono">01</sup></button>
+              <button class="filter" type="button" data-filter="dados" aria-pressed="false"><span data-i18n="filter.dados">Dados</span><sup class="mono">04</sup></button>
+            </div>
           </div>
           <p class="sr-only" id="filter-status" aria-live="polite"></p>
-          <div class="projects-grid">
-            <article class="card project" data-category="ia dados" data-reveal>
-              <a class="project-media" href="https://github.com/tech-challenge-fiap-GRUPO-02-2026/tech_challenge_3" target="_blank" rel="noopener" aria-label="Ver código de Assistente Médico Virtual no GitHub">
-                <img src="images/covers/projeto-13.svg" alt="Capa do projeto Assistente Médico Virtual" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">IA · FIAP</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">13 /</span>
-                <h3>Assistente Médico Virtual</h3>
-                <p>Assistente clínico com RAG sobre protocolos internos, fluxo de decisão em LangGraph, fine-tuning LoRA/PEFT e anonimização de dados sensíveis — cita a fonte de cada resposta e registra logs de auditoria.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">LoRA</span></div>
-                  <span class="project-links"><a class="link-arrow" href="https://youtu.be/ll_wW0i3zXM" target="_blank" rel="noopener">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Assistente Médico Virtual</span></a><a class="link-arrow" href="https://github.com/tech-challenge-fiap-GRUPO-02-2026/tech_challenge_3" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Assistente Médico Virtual</span></a></span>
+
+          <article class="feature p-item" data-category="ia dados" data-reveal>
+            <div class="p-anim">
+              <div class="feature-card card" data-tilt="4">
+                <span class="feature-ghost" aria-hidden="true">13</span>
+                <a class="feature-media" href="https://github.com/tech-challenge-fiap-GRUPO-02-2026/tech_challenge_3" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="images/covers/projeto-13.svg" alt="Capa do projeto Assistente Médico Virtual: RAG, LangGraph e fine-tuning LoRA" data-i18n-attr="alt:p13.alt;src:p13.img" width="1200" height="750" />
+                  <span class="feature-scan" aria-hidden="true"></span>
+                </a>
+                <div class="feature-body">
+                  <div class="feature-meta"><span class="dot-live"></span><span class="mono" data-i18n="feat.kicker">Projeto em destaque · Pós-Tech FIAP em IA</span></div>
+                  <h3 class="feature-title" data-i18n="p13.title">Assistente Médico Virtual</h3>
+                  <dl class="p-facts"><div><dt data-i18n="lbl.prob">Problema</dt><dd data-i18n="p13.prob">Responder dúvidas clínicas com base em protocolos internos, sem expor dados sensíveis de pacientes.</dd></div><div><dt data-i18n="lbl.sol">Solução</dt><dd data-i18n="p13.sol">RAG sobre os protocolos, fluxo de decisão em LangGraph, fine-tuning LoRA/PEFT de um LLM e anonimização de dados sensíveis.</dd></div><div class="is-result"><dt data-i18n="lbl.res">Resultado</dt><dd data-i18n="p13.res">Cada resposta cita a fonte e gera log de auditoria. Demo em vídeo e código abertos.</dd></div></dl>
+                  <ul class="chips" aria-label="Stack"><li class="chip">RAG</li><li class="chip">LangGraph</li><li class="chip">LLM</li><li class="chip" data-i18n="p13.tag3">Fine-tuning LoRA · PEFT</li></ul>
+                  <div class="btn-row"><a class="btn btn-primary" href="https://youtu.be/ll_wW0i3zXM" target="_blank" rel="noopener" data-i18n-attr="aria-label:p13.demoLabel" aria-label="Vídeo de demonstração de Assistente Médico Virtual no YouTube (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span data-i18n="p13.demo">Ver demo</span></a><a class="btn btn-ghost" href="https://github.com/tech-challenge-fiap-GRUPO-02-2026/tech_challenge_3" target="_blank" rel="noopener" data-i18n-attr="aria-label:p13.codeLabel" aria-label="Código de Assistente Médico Virtual no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p13.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
                 </div>
               </div>
-            </article>
-            <article class="card project" data-category="ia dados" data-reveal>
-              <a class="project-media" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase2" target="_blank" rel="noopener" aria-label="Ver código de Otimização de Rotas Médicas no GitHub">
-                <img src="images/covers/projeto-12.svg" alt="Capa do projeto Otimização de Rotas Médicas" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">IA · FIAP</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">12 /</span>
-                <h3>Otimização de Rotas Médicas</h3>
-                <p>Algoritmo genético para TSP e VRP com restrições de capacidade, autonomia e prioridade de entrega, visualização em Pygame, relatórios gerados por LLM e 62 testes automatizados.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">Python</span><span class="tag">Alg. Genéticos</span><span class="tag">LLM</span></div>
-                  <span class="project-links"><a class="link-arrow" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase2" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Otimização de Rotas Médicas</span></a></span>
-                </div>
+            </div>
+          </article>
+
+          <ul class="p-grid" data-reveal="stagger">
+            <li class="p-item" data-category="ia dados">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">12</span>
+                  <a class="p-media" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase2" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-12.svg" alt="Capa do projeto Otimização de Rotas Médicas: algoritmo genético em Python" data-i18n-attr="alt:p12.alt;src:p12.img" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">12 /</span><span class="p-badge" data-i18n="p12.badge">IA · FIAP</span></div>
+                    <h3 class="p-title" data-i18n="p12.title">Otimização de Rotas Médicas</h3>
+                    <dl class="p-facts"><div><dt data-i18n="lbl.prob">Problema</dt><dd data-i18n="p12.prob">Planejar rotas de entregas médicas respeitando capacidade, autonomia e prioridade de entrega.</dd></div><div><dt data-i18n="lbl.sol">Solução</dt><dd data-i18n="p12.sol">Algoritmo genético para TSP e VRP, visualização em Pygame e relatórios gerados por LLM.</dd></div><div class="is-result"><dt data-i18n="lbl.res">Resultado</dt><dd data-i18n="p12.res">62 testes automatizados.</dd></div></dl>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip">Python</li><li class="chip" data-i18n="p12.tag1">Algoritmos genéticos</li><li class="chip">LLM</li><li class="chip">Pygame</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase2" target="_blank" rel="noopener" data-i18n-attr="aria-label:p12.codeLabel" aria-label="Código de Otimização de Rotas Médicas no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p12.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="ia dados" data-reveal>
-              <a class="project-media" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase1" target="_blank" rel="noopener" aria-label="Ver código de Classificador de Risco de Câncer no GitHub">
-                <img src="images/covers/projeto-11.svg" alt="Capa do projeto Classificador de Risco de Câncer" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">IA · FIAP</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">11 /</span>
-                <h3>Classificador de Risco de Câncer</h3>
-                <p>Modelo de machine learning para triagem clínica: pipeline scikit-learn com feature engineering, Random Forest + SMOTE e threshold ajustado — recall de 9% para 36% — servido via FastAPI e Docker.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">scikit-learn</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
-                  <span class="project-links"><a class="link-arrow" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase1" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Classificador de Risco de Câncer</span></a></span>
-                </div>
+            </li>
+            <li class="p-item" data-category="ia dados">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">11</span>
+                  <a class="p-media" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-11.svg" alt="Capa do projeto Classificador de Risco de Câncer: machine learning com scikit-learn" data-i18n-attr="alt:p11.alt;src:p11.img" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">11 /</span><span class="p-badge" data-i18n="p11.badge">IA · FIAP</span></div>
+                    <h3 class="p-title" data-i18n="p11.title">Classificador de Risco de Câncer</h3>
+                    <dl class="p-facts"><div><dt data-i18n="lbl.prob">Problema</dt><dd data-i18n="p11.prob">Apoiar a triagem clínica identificando pacientes com risco de câncer.</dd></div><div><dt data-i18n="lbl.sol">Solução</dt><dd data-i18n="p11.sol">Pipeline scikit-learn com feature engineering, Random Forest + SMOTE e threshold ajustado, servido via FastAPI e Docker.</dd></div><div class="is-result"><dt data-i18n="lbl.res">Resultado</dt><dd data-i18n="p11.res">Recall de 9% para 36% com o ajuste de threshold.</dd></div></dl>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip" data-i18n="p11.tag0">Machine learning</li><li class="chip">scikit-learn</li><li class="chip">FastAPI</li><li class="chip">Docker</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/tech-challenge-fiap-GRUPO-2026/tech-challenge-fase1" target="_blank" rel="noopener" data-i18n-attr="aria-label:p11.codeLabel" aria-label="Código de Classificador de Risco de Câncer no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p11.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="java web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/Sistema-de-Gestao-de-Produtos" target="_blank" rel="noopener" aria-label="Ver código de Sistema de Gestão de Produtos no GitHub">
-                <img src="images/covers/projeto-10.svg" alt="Capa do projeto Sistema de Gestão de Produtos" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Java</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">10 /</span>
-                <h3>Sistema de Gestão de Produtos</h3>
-                <p>Gestão de produtos em Java 24 com interface web e CRUD completo.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">Java 24</span><span class="tag">MySQL</span><span class="tag">CRUD</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/Sistema-de-Gestao-de-Produtos" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Sistema de Gestão de Produtos</span></a>
-                </div>
+            </li>
+            <li class="p-item" data-category="web">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">02</span>
+                  <a class="p-media" href="https://github.com/FelipeSoeiroLopes/Projeto-Ficha-de-colaboradores" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-02.svg" alt="Capa do projeto Ficha do Colaborador: sistema web de cadastro" data-i18n-attr="alt:p2.alt;src:p2.img" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">02 /</span><span class="p-badge" data-i18n="p2.badge">Web · SIMPAR</span></div>
+                    <h3 class="p-title" data-i18n="p2.title">Ficha do Colaborador</h3>
+                    <dl class="p-facts"><div><dt data-i18n="lbl.prob">Problema</dt><dd data-i18n="p2.prob">Agilizar o cadastro de colaboradores no Service Desk da SIMPAR.</dd></div><div><dt data-i18n="lbl.sol">Solução</dt><dd data-i18n="p2.sol">Sistema web de cadastro feito com HTML, CSS e JavaScript.</dd></div><div class="is-result"><dt data-i18n="lbl.res">Resultado</dt><dd data-i18n="p2.res">+30% de eficiência no Service Desk.</dd></div></dl>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/Projeto-Ficha-de-colaboradores" target="_blank" rel="noopener" data-i18n-attr="aria-label:p2.codeLabel" aria-label="Código de Ficha do Colaborador no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p2.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="java web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/Spotify-Clone-Sistema-de-Cadastro" target="_blank" rel="noopener" aria-label="Ver código de Spotify Clone no GitHub">
-                <img src="images/covers/projeto-09.svg" alt="Capa do projeto Spotify Clone" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Java Web</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">09 /</span>
-                <h3>Spotify Clone</h3>
-                <p>Sistema de cadastro inspirado no Spotify com Java Web, JSP, MySQL e interface moderna.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">Java</span><span class="tag">JSP</span><span class="tag">MySQL</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/Spotify-Clone-Sistema-de-Cadastro" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Spotify Clone</span></a>
-                </div>
+            </li>
+            <li class="p-item" data-category="java web">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">10</span>
+                  <a class="p-media" href="https://github.com/FelipeSoeiroLopes/Sistema-de-Gestao-de-Produtos" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-10.svg" alt="Capa do projeto Sistema de Gestão de Produtos em Java e MySQL" data-i18n-attr="alt:p10.alt;src:p10.img" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">10 /</span><span class="p-badge" data-i18n="p10.badge">Java</span></div>
+                    <h3 class="p-title" data-i18n="p10.title">Sistema de Gestão de Produtos</h3>
+                    <p class="p-desc" data-i18n="p10.desc">Sistema web em Java 24 com MySQL para gestão de produtos, com CRUD completo.</p>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip">Java 24</li><li class="chip">MySQL</li><li class="chip">CRUD</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/Sistema-de-Gestao-de-Produtos" target="_blank" rel="noopener" data-i18n-attr="aria-label:p10.codeLabel" aria-label="Código de Sistema de Gestão de Produtos no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p10.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/tecnosoluti" target="_blank" rel="noopener" aria-label="Ver código de TecnoSoluti ERP no GitHub">
-                <img src="images/covers/projeto-08.svg" alt="Capa do projeto TecnoSoluti ERP" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Sistema</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">08 /</span>
-                <h3>TecnoSoluti ERP</h3>
-                <p>Um sistema ERP para a empresa TecnoSoluti.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/tecnosoluti" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de TecnoSoluti ERP</span></a>
-                </div>
+            </li>
+            <li class="p-item" data-category="java web">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">09</span>
+                  <a class="p-media" href="https://github.com/FelipeSoeiroLopes/Spotify-Clone-Sistema-de-Cadastro" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-09.svg" alt="Capa do projeto Spotify Clone em Java Web, JSP e MySQL" data-i18n-attr="alt:p9.alt" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">09 /</span><span class="p-badge" data-i18n="p9.badge">Java Web</span></div>
+                    <h3 class="p-title" data-i18n="p9.title">Spotify Clone</h3>
+                    <p class="p-desc" data-i18n="p9.desc">Cadastro de usuários inspirado no Spotify, com Java Web (JSP), MySQL e interface moderna.</p>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip">Java</li><li class="chip">JSP</li><li class="chip">MySQL</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/Spotify-Clone-Sistema-de-Cadastro" target="_blank" rel="noopener" data-i18n-attr="aria-label:p9.codeLabel" aria-label="Código de Spotify Clone no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p9.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/cinema-PSSI/tree/felpsteste" target="_blank" rel="noopener" aria-label="Ver código de Sistema de Cinema PSSI no GitHub">
-                <img src="images/covers/projeto-07.svg" alt="Capa do projeto Sistema de Cinema PSSI" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Web</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">07 /</span>
-                <h3>Sistema de Cinema PSSI</h3>
-                <p>Sistema para gerenciamento de um cinema, projeto da faculdade (PSSI).</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/cinema-PSSI/tree/felpsteste" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Sistema de Cinema PSSI</span></a>
-                </div>
+            </li>
+            <li class="p-item" data-category="web">
+              <div class="p-anim">
+                <article class="card p-card" data-tilt="7">
+                  <span class="p-ghost" aria-hidden="true">04</span>
+                  <a class="p-media" href="https://github.com/FelipeSoeiroLopes/FelipeSoeiroLopes.github.io" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/covers/projeto-04.svg" alt="Capa do projeto deste portfólio em HTML, CSS, JavaScript e Three.js" data-i18n-attr="alt:p4.alt;src:p4.img" width="1200" height="750" />
+                  </a>
+                  <div class="p-body">
+                    <div class="p-meta"><span class="mono p-num">04 /</span><span class="p-badge" data-i18n="p4.badge">Web</span></div>
+                    <h3 class="p-title" data-i18n="p4.title">Este Portfólio</h3>
+                    <p class="p-desc" data-i18n="p4.desc">Este site, feito à mão: HTML, CSS e JavaScript, cena 3D em Three.js, animações com GSAP e versão bilíngue PT/EN.</p>
+                    <ul class="chips p-tags" aria-label="Stack"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li><li class="chip">Three.js</li><li class="chip">GSAP</li></ul>
+                    <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/FelipeSoeiroLopes.github.io" target="_blank" rel="noopener" data-i18n-attr="aria-label:p4.codeLabel" aria-label="Código de Este Portfólio no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p4.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                  </div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="api web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/TemperaturaAPI" target="_blank" rel="noopener" aria-label="Ver código de Previsão do Tempo com API no GitHub">
-                <img src="images/covers/projeto-06.svg" alt="Capa do projeto Previsão do Tempo com API" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">API</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">06 /</span>
-                <h3>Previsão do Tempo com API</h3>
-                <p>Aplicação que consome uma API para exibir a previsão do tempo.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">CSS</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/TemperaturaAPI" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Previsão do Tempo com API</span></a>
-                </div>
+            </li>
+          </ul>
+
+          <div class="proj-minor" data-minor-group>
+            <div class="proj-minor-head">
+              <span class="eyebrow" data-i18n="minor.eyebrow">Estudos</span>
+              <h2 class="proj-minor-title" data-i18n="minor.title">Projetos menores de faculdade e estudo.</h2>
+            </div>
+            <ul class="p-mini-grid">
+            <li class="p-item p-mini" data-category="web">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">08 /</span><span class="p-badge" data-i18n="p8.badge">Sistema</span></div>
+                  <h3 class="p-mini-title" data-i18n="p8.title">TecnoSoluti ERP</h3>
+                  <p class="p-desc" data-i18n="p8.desc">Um sistema ERP para a empresa TecnoSoluti.</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/tecnosoluti" target="_blank" rel="noopener" data-i18n-attr="aria-label:p8.codeLabel" aria-label="Código de TecnoSoluti ERP no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p8.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="java" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/CalculadoraJava" target="_blank" rel="noopener" aria-label="Ver código de Calculadora Java no GitHub">
-                <img src="images/covers/projeto-05.svg" alt="Capa do projeto Calculadora Java" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Java</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">05 /</span>
-                <h3>Calculadora Java</h3>
-                <p>Uma calculadora simples desenvolvida em Java.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">Java</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/CalculadoraJava" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Calculadora Java</span></a>
-                </div>
+            </li>
+            <li class="p-item p-mini" data-category="web">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">07 /</span><span class="p-badge" data-i18n="p7.badge">Faculdade</span></div>
+                  <h3 class="p-mini-title" data-i18n="p7.title">Sistema de Cinema PSSI</h3>
+                  <p class="p-desc" data-i18n="p7.desc">Sistema para gerenciamento de um cinema, projeto da faculdade (PSSI).</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/cinema-PSSI/tree/felpsteste" target="_blank" rel="noopener" data-i18n-attr="aria-label:p7.codeLabel" aria-label="Código de Sistema de Cinema PSSI no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p7.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/FelipeSoeiroLopes.github.io" target="_blank" rel="noopener" aria-label="Ver código de Este Portfólio no GitHub">
-                <img src="images/covers/projeto-04.svg" alt="Capa do projeto Este Portfólio" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Web</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">04 /</span>
-                <h3>Este Portfólio</h3>
-                <p>O código-fonte deste portfólio, feito com HTML, CSS, JavaScript e Motion.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Motion</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/FelipeSoeiroLopes.github.io" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Este Portfólio</span></a>
-                </div>
+            </li>
+            <li class="p-item p-mini" data-category="api web">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">06 /</span><span class="p-badge" data-i18n="p6.badge">API</span></div>
+                  <h3 class="p-mini-title" data-i18n="p6.title">Previsão do Tempo com API</h3>
+                  <p class="p-desc" data-i18n="p6.desc">Aplicação que consome uma API para exibir a previsão do tempo.</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">JavaScript</li><li class="chip">API</li><li class="chip">CSS</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/TemperaturaAPI" target="_blank" rel="noopener" data-i18n-attr="aria-label:p6.codeLabel" aria-label="Código de Previsão do Tempo com API no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p6.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/lista-de-compras" target="_blank" rel="noopener" aria-label="Ver código de Lista de Compras no GitHub">
-                <img src="images/covers/projeto-03.svg" alt="Capa do projeto Lista de Compras" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Web</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">03 /</span>
-                <h3>Lista de Compras</h3>
-                <p>Aplicação web simples para criar e gerenciar listas de compras.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/lista-de-compras" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Lista de Compras</span></a>
-                </div>
+            </li>
+            <li class="p-item p-mini" data-category="dados">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">01 /</span><span class="p-badge" data-i18n="p1.badge">Banco de dados</span></div>
+                  <h3 class="p-mini-title" data-i18n="p1.title">Banco de Dados MySQL</h3>
+                  <p class="p-desc" data-i18n="p1.desc">Projetos e scripts SQL para gerenciamento e manipulação de bancos de dados MySQL.</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">MySQL</li><li class="chip">SQL</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/Projetos-banco-de-dados/tree/main" target="_blank" rel="noopener" data-i18n-attr="aria-label:p1.codeLabel" aria-label="Código de Banco de Dados MySQL no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p1.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="web" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/Projeto-Ficha-de-colaboradores" target="_blank" rel="noopener" aria-label="Ver código de Ficha do Colaborador no GitHub">
-                <img src="images/covers/projeto-02.svg" alt="Capa do projeto Ficha do Colaborador" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Web</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">02 /</span>
-                <h3>Ficha do Colaborador</h3>
-                <p>Sistema de cadastro de colaboradores com tecnologias web front-end — aumentou em 30% a eficiência do Service Desk.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/Projeto-Ficha-de-colaboradores" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Ficha do Colaborador</span></a>
-                </div>
+            </li>
+            <li class="p-item p-mini" data-category="java">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">05 /</span><span class="p-badge" data-i18n="p5.badge">Java</span></div>
+                  <h3 class="p-mini-title" data-i18n="p5.title">Calculadora Java</h3>
+                  <p class="p-desc" data-i18n="p5.desc">Uma calculadora simples desenvolvida em Java.</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">Java</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/CalculadoraJava" target="_blank" rel="noopener" data-i18n-attr="aria-label:p5.codeLabel" aria-label="Código de Calculadora Java no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p5.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
-            <article class="card project" data-category="dados" data-reveal>
-              <a class="project-media" href="https://github.com/FelipeSoeiroLopes/Projetos-banco-de-dados/tree/main" target="_blank" rel="noopener" aria-label="Ver código de Banco de Dados MySQL no GitHub">
-                <img src="images/covers/projeto-01.svg" alt="Capa do projeto Banco de Dados MySQL" width="1200" height="750" loading="lazy" />
-                <span class="project-badge">Banco de Dados</span>
-                <span class="project-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </a>
-              <div class="project-body">
-                <span class="project-num">01 /</span>
-                <h3>Banco de Dados MySQL</h3>
-                <p>Projetos e scripts SQL para gerenciamento e manipulação de bancos de dados MySQL.</p>
-                <div class="project-foot">
-                  <div class="tags"><span class="tag">MySQL</span><span class="tag">SQL</span></div>
-                  <a class="link-arrow" href="https://github.com/FelipeSoeiroLopes/Projetos-banco-de-dados/tree/main" target="_blank" rel="noopener">Código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="sr-only"> de Banco de Dados MySQL</span></a>
-                </div>
+            </li>
+            <li class="p-item p-mini" data-category="web">
+              <div class="p-anim">
+                <article class="card p-mini-card">
+                  <div class="p-meta"><span class="mono p-num">03 /</span><span class="p-badge" data-i18n="p3.badge">Web</span></div>
+                  <h3 class="p-mini-title" data-i18n="p3.title">Lista de Compras</h3>
+                  <p class="p-desc" data-i18n="p3.desc">Aplicação web simples para criar e gerenciar listas de compras.</p>
+                  <ul class="chips p-tags" aria-label="Stack"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+                  <div class="p-links"><a class="p-link" href="https://github.com/FelipeSoeiroLopes/lista-de-compras" target="_blank" rel="noopener" data-i18n-attr="aria-label:p3.codeLabel" aria-label="Código de Lista de Compras no GitHub (abre em nova aba)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="p3.code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                </article>
               </div>
-            </article>
+            </li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <section class="section proj-cta">
         <div class="container">
           <div class="card cta-band" data-reveal>
-            <span class="eyebrow">Sempre construindo</span>
-            <h2 class="h-section" data-split>Tem muito mais <em>no meu GitHub.</em></h2>
-            <p class="lead">Estes são só os destaques. No GitHub você encontra experimentos, estudos e o código completo de cada projeto.</p>
-            <div class="btn-row"><a href="https://github.com/FelipeSoeiroLopes?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary"><svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg> Explorar o GitHub</a></div>
+            <span class="cta-ghost" aria-hidden="true">git</span>
+            <span class="eyebrow" data-i18n="cta.eyebrow">Sempre construindo</span>
+            <h2 class="h2" data-split data-i18n="cta.title">Tem muito mais <em class="serif">no meu GitHub</em>.</h2>
+            <p class="lead" data-i18n="cta.lead">Estes são só os destaques. No GitHub você encontra experimentos, estudos e o código completo de cada projeto.</p>
+            <div class="btn-row"><a href="https://github.com/FelipeSoeiroLopes?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span data-i18n="cta.btn">Explorar o GitHub</span></a></div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-big">
-          <h2>Tem um problema difícil? <em>Me conta.</em></h2>
-          <a class="btn btn-primary" href="contato.html">Falar comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-        <div class="footer-grid">
-          <div>
-            <h4>Felipe Soeiro Lopes</h4>
-            <p>Desenvolvedor de IA, RPA e Full Stack. Agentes de IA, automação e dados transformando a forma de trabalhar.</p>
-            <div class="socials" style="margin-top:1.4rem">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-          </div>
-          <div>
-            <h4>Navegação</h4>
-            <nav class="footer-links" aria-label="Rodapé">
-              <a href="index.html">Início</a>
-              <a href="projetos.html">Projetos</a>
-              <a href="formacoes.html">Formações</a>
-              <a href="experiencia.html">Experiências</a>
-              <a href="depoimentos.html">Depoimentos</a>
-              <a href="contato.html">Contato</a>
-            </nav>
-          </div>
-          <div>
-            <h4>Contato</h4>
-            <div class="footer-links">
-              <a href="mailto:felipesoeiro.contato@outlook.com.br">E-mail</a>
-              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://wa.me/5511955558936" target="_blank" rel="noopener">WhatsApp</a>
-              <a href="path/CV_FELIPESLOPES.pdf" download>Currículo PT-BR (PDF)</a>
-              <a href="path/CV_FELIPESLOPES_EN.pdf" download>Resume English (PDF)</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>© 2026 Felipe Soeiro Lopes — todos os direitos reservados.</p>
-          <p>Feito à mão com HTML, CSS, JavaScript e Motion.</p>
-        </div>
-      </div>
-    </footer>
+    <footer data-site-footer></footer>
 
-    <a href="#conteudo" class="to-top" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
-
-    <script src="vendor/motion.js"></script>
-    <script src="site.js"></script>
+    <script type="application/json" id="i18n-page">
+    {
+      "pt": {
+        "meta.title": "Projetos de IA, Machine Learning e Full Stack · Felipe Soeiro Lopes",
+        "meta.description": "Projetos de Felipe Soeiro Lopes: assistente médico com RAG, LangGraph e fine-tuning LoRA, machine learning com scikit-learn e FastAPI (pós em IA da FIAP) e sistemas em Java e MySQL. Código no GitHub.",
+        "status.one": "1 projeto exibido",
+        "status.many": "{n} projetos exibidos"
+      },
+      "en": {
+        "lbl.prob": "Problem",
+        "lbl.sol": "Solution",
+        "lbl.res": "Result",
+        "p13.badge": "AI · FIAP",
+        "p13.title": "Virtual Medical Assistant",
+        "p13.desc": "A clinical assistant with RAG over internal protocols, a LangGraph decision flow, LoRA/PEFT fine-tuning and anonymization of sensitive data.",
+        "p13.img": "images/covers/en/projeto-13.svg",
+        "p13.alt": "Virtual Medical Assistant project cover: RAG, LangGraph and LoRA fine-tuning",
+        "p13.prob": "Answer clinical questions grounded in internal protocols without exposing sensitive patient data.",
+        "p13.sol": "RAG over the protocols, a LangGraph decision flow, LoRA/PEFT fine-tuning of an LLM and anonymization of sensitive data.",
+        "p13.res": "Every answer cites its source and leaves an audit log. Demo video and code are public.",
+        "p13.tag3": "LoRA · PEFT fine-tuning",
+        "p13.code": "Code",
+        "p13.codeLabel": "Virtual Medical Assistant source code on GitHub (opens in a new tab)",
+        "p13.demo": "Watch demo",
+        "p13.demoLabel": "Virtual Medical Assistant demo video on YouTube (opens in a new tab)",
+        "feat.kicker": "Featured project · FIAP postgraduate in AI",
+        "p12.badge": "AI · FIAP",
+        "p12.title": "Medical Route Optimization",
+        "p12.desc": "A genetic algorithm for TSP and VRP with constraints, a Pygame visualization, LLM-written reports and 62 automated tests.",
+        "p12.img": "images/covers/en/projeto-12.svg",
+        "p12.alt": "Medical Route Optimization project cover: genetic algorithm in Python",
+        "p12.prob": "Plan medical delivery routes that respect capacity, range and delivery priority.",
+        "p12.sol": "A genetic algorithm for TSP and VRP, a Pygame visualization and LLM-generated reports.",
+        "p12.res": "62 automated tests.",
+        "p12.tag1": "Genetic algorithms",
+        "p12.code": "Code",
+        "p12.codeLabel": "Medical Route Optimization source code on GitHub (opens in a new tab)",
+        "p11.badge": "AI · FIAP",
+        "p11.title": "Cancer Risk Classifier",
+        "p11.desc": "A machine learning model for clinical screening, served through FastAPI and Docker.",
+        "p11.img": "images/covers/en/projeto-11.svg",
+        "p11.alt": "Cancer Risk Classifier project cover: machine learning with scikit-learn",
+        "p11.prob": "Support clinical screening by flagging patients at risk of cancer.",
+        "p11.sol": "A scikit-learn pipeline with feature engineering, Random Forest + SMOTE and a tuned threshold, served through FastAPI and Docker.",
+        "p11.res": "Recall up from 9% to 36% after threshold tuning.",
+        "p11.tag0": "Machine learning",
+        "p11.code": "Code",
+        "p11.codeLabel": "Cancer Risk Classifier source code on GitHub (opens in a new tab)",
+        "p2.badge": "Web · SIMPAR",
+        "p2.title": "Employee Record",
+        "p2.desc": "A web-based employee registration system used on the SIMPAR Service Desk.",
+        "p2.img": "images/covers/en/projeto-02.svg",
+        "p2.alt": "Employee Record project cover: registration web app",
+        "p2.prob": "Speed up employee registration on the SIMPAR Service Desk.",
+        "p2.sol": "A registration web app built with HTML, CSS and JavaScript.",
+        "p2.res": "30% more Service Desk efficiency.",
+        "p2.code": "Code",
+        "p2.codeLabel": "Employee Record source code on GitHub (opens in a new tab)",
+        "p10.badge": "Java",
+        "p10.title": "Product Management System",
+        "p10.desc": "A Java 24 web system with MySQL for product management, with full CRUD.",
+        "p10.img": "images/covers/en/projeto-10.svg",
+        "p10.alt": "Product Management System project cover: Java and MySQL",
+        "p10.code": "Code",
+        "p10.codeLabel": "Product Management System source code on GitHub (opens in a new tab)",
+        "p9.badge": "Java Web",
+        "p9.title": "Spotify Clone",
+        "p9.desc": "A Spotify-inspired user sign-up system built with Java Web (JSP) and MySQL, wrapped in a modern interface.",
+        "p9.alt": "Spotify Clone project cover: Java Web, JSP and MySQL",
+        "p9.code": "Code",
+        "p9.codeLabel": "Spotify Clone source code on GitHub (opens in a new tab)",
+        "p4.badge": "Web",
+        "p4.title": "This Portfolio",
+        "p4.desc": "This very site, handmade: HTML, CSS and JavaScript, a Three.js 3D scene, GSAP animations and a bilingual PT/EN version.",
+        "p4.img": "images/covers/en/projeto-04.svg",
+        "p4.alt": "This portfolio project cover: HTML, CSS, JavaScript and Three.js",
+        "p4.code": "Code",
+        "p4.codeLabel": "This Portfolio source code on GitHub (opens in a new tab)",
+        "p8.badge": "System",
+        "p8.title": "TecnoSoluti ERP",
+        "p8.desc": "An ERP system built for the company TecnoSoluti.",
+        "p8.code": "Code",
+        "p8.codeLabel": "TecnoSoluti ERP source code on GitHub (opens in a new tab)",
+        "p7.badge": "College",
+        "p7.title": "PSSI Cinema System",
+        "p7.desc": "A system to run a movie theater, built as a college project (PSSI).",
+        "p7.code": "Code",
+        "p7.codeLabel": "PSSI Cinema System source code on GitHub (opens in a new tab)",
+        "p6.badge": "API",
+        "p6.title": "Weather Forecast API App",
+        "p6.desc": "An app that consumes a weather API and shows the forecast.",
+        "p6.code": "Code",
+        "p6.codeLabel": "Weather Forecast API App source code on GitHub (opens in a new tab)",
+        "p1.badge": "Database",
+        "p1.title": "MySQL Databases",
+        "p1.desc": "SQL projects and scripts for managing and manipulating MySQL databases.",
+        "p1.code": "Code",
+        "p1.codeLabel": "MySQL Databases source code on GitHub (opens in a new tab)",
+        "p5.badge": "Java",
+        "p5.title": "Java Calculator",
+        "p5.desc": "A simple calculator written in Java.",
+        "p5.code": "Code",
+        "p5.codeLabel": "Java Calculator source code on GitHub (opens in a new tab)",
+        "p3.badge": "Web",
+        "p3.title": "Shopping List",
+        "p3.desc": "A simple web app to create and manage shopping lists.",
+        "p3.code": "Code",
+        "p3.codeLabel": "Shopping List source code on GitHub (opens in a new tab)",
+        "filter.todos": "All",
+        "filter.ia": "AI",
+        "filter.web": "Web",
+        "filter.java": "Java",
+        "filter.api": "API",
+        "filter.dados": "Data",
+        "meta.title": "AI, Machine Learning & Full Stack Projects · Felipe Soeiro Lopes",
+        "meta.description": "Projects by Felipe Soeiro Lopes: a medical assistant with RAG, LangGraph and LoRA fine-tuning, machine learning with scikit-learn and FastAPI (FIAP AI postgraduate) and Java/MySQL systems. Code on GitHub.",
+        "hero.eyebrow": "Projects",
+        "hero.title": "Applied <em class=\"serif\">AI</em> and full stack projects.",
+        "hero.lead": "AI projects from my FIAP postgraduate program come first (RAG, LangGraph, LoRA fine-tuning, machine learning), followed by Java and web systems. Each card shows the problem, solution, stack and result. The AI agents and RPA automations I deliver at Samsung SDS belong to clients and are described under <a href=\"experiencia.html\">Experience</a>.",
+        "hero.stat1": "projects on display",
+        "hero.stat2": "AI projects (FIAP)",
+        "hero.stat3": "automated tests in the routing project",
+        "hero.cue": "Scroll",
+        "list.eyebrow": "Selected work",
+        "list.title": "AI first, <em class=\"serif\">filtered</em> your way.",
+        "filter.label": "Filter projects by category",
+        "minor.eyebrow": "Study projects",
+        "minor.title": "Smaller projects from college and self-study.",
+        "status.one": "1 project shown",
+        "status.many": "{n} projects shown",
+        "cta.eyebrow": "Always building",
+        "cta.title": "There's a lot more <em class=\"serif\">on my GitHub</em>.",
+        "cta.lead": "These are just the highlights. On GitHub you'll find experiments, studies and the full source of every project.",
+        "cta.btn": "Explore my GitHub"
+      }
+    }
+    </script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="assets/js/core.js" defer></script>
+    <script type="module" src="assets/js/scene.min.js"></script>
+    <script src="assets/js/projetos.js" defer></script>
   </body>
 </html>

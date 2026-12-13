@@ -1,8 +1,13 @@
 {
+  "private": true,
   "scripts": {
-    "vendor": "node -e \"require('fs').copyFileSync('node_modules/motion/dist/motion.js','vendor/motion.js')\""
+    "build:scene": "esbuild assets/js/scene.src.js --bundle --minify --format=esm --target=es2020 --outfile=assets/js/scene.min.js",
+    "vendor": "node -e \"const f=require('fs');f.copyFileSync('node_modules/gsap/dist/gsap.min.js','vendor/gsap.min.js');f.copyFileSync('node_modules/gsap/dist/ScrollTrigger.min.js','vendor/ScrollTrigger.min.js');f.copyFileSync('node_modules/lenis/dist/lenis.min.js','vendor/lenis.min.js')\""
   },
-  "dependencies": {
-    "motion": "^14.6.0"
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0",
+    "three": "^0.187.0"
   }
 }

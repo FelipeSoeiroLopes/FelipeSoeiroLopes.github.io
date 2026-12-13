@@ -3,262 +3,269 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Experiências · Felipe Soeiro Lopes</title>
-    <meta name="description" content="Trajetória profissional de Felipe Soeiro Lopes: Desenvolvedor RPA e Full Stack na Samsung SDS, com experiências anteriores na SIMPAR." />
+    <title>Experiência: IA, RPA e Full Stack · Felipe Soeiro Lopes</title>
+    <meta name="description" content="Experiência de Felipe Soeiro Lopes: Desenvolvedor RPA e Full Stack na Samsung SDS, criando agentes de IA com LLMs, RAG, AWS Bedrock e Google Cloud, automações Brity RPA e apps Java Spring Boot. Antes, RPA e Service Desk na SIMPAR." />
     <meta name="author" content="Felipe Soeiro Lopes" />
-    <meta name="theme-color" content="#04060c" />
+    <meta name="theme-color" content="#05060a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Experiências | Felipe Soeiro Lopes" />
-    <meta property="og:description" content="Trajetória profissional de Felipe Soeiro Lopes: Desenvolvedor RPA e Full Stack na Samsung SDS, com experiências anteriores na SIMPAR." />
+    <meta property="og:title" content="Experiência: IA, RPA e Full Stack | Felipe Soeiro Lopes" />
+    <meta property="og:description" content="Desenvolvedor RPA e Full Stack na Samsung SDS: agentes de IA com LLMs e RAG, Brity RPA, Java Spring Boot e Python. Antes, RPA e Service Desk na SIMPAR." />
     <meta property="og:image" content="https://felipesoeirolopes.github.io/images/felipe-foto.jpg" />
     <meta property="og:url" content="https://felipesoeirolopes.github.io/experiencia.html" />
     <meta property="og:locale" content="pt_BR" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/png" href="images/felpsdevsemfundo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/core.css" />
+    <link rel="stylesheet" href="assets/css/experiencia.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="backdrop" aria-hidden="true"><span class="aurora aurora-1"></span><span class="aurora aurora-2"></span><span class="aurora aurora-3"></span></div>
+  <body data-page="experiencia">
+    <canvas id="scene3d" data-scene="tunnel" aria-hidden="true"></canvas>
+    <div class="stage-vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="brand">
-          <button class="brand-logo" id="logoSecreta" type="button" aria-label="Abrir FelpsDev Arcade (easter egg)" title="FelpsDev Arcade">
-            <img src="images/felpsdevsemfundo.png" alt="" width="40" height="40" />
-          </button>
-          <a class="brand-text" href="index.html">
-            <strong>Felipe Lopes<span aria-hidden="true">.</span></strong>
-            <small>RPA · FULL STACK · IA</small>
-          </a>
-        </div>
-        <ul class="nav-links">
-            <li class="nav-indicator" role="presentation" aria-hidden="true"></li>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="formacoes.html">Formações</a></li>
-            <li><a href="experiencia.html" aria-current="page">Experiências</a></li>
-            <li><a href="depoimentos.html">Depoimentos</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="contato.html">Vamos conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel"><span class="menu-text">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-      </nav>
-    </header>
-
-    <div class="mobile-panel" id="mobile-panel">
-      <ol>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="formacoes.html">Formações</a></li>
-          <li><a href="experiencia.html" aria-current="page">Experiências</a></li>
-          <li><a href="depoimentos.html">Depoimentos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-      </ol>
-      <div class="mobile-foot">
-        <div class="cv-menu">
-              <button class="btn btn-ghost btn-down cv-toggle" type="button" aria-expanded="false" aria-haspopup="dialog">Baixar currículo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-            </div>
-        <div class="socials">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-      </div>
-    </div>
+    <header data-site-header></header>
 
     <main id="conteudo">
-      <section class="page-hero">
+      <section class="page-hero xp-hero" data-hero>
         <div class="container">
-          <span class="eyebrow" data-intro>Carreira</span>
-          <h1 class="h-page">Da automação à <em>engenharia de IA.</em></h1>
-          <p class="lead" data-intro>Uma jornada que começou no suporte, passou pela automação e hoje une desenvolvimento full stack e agentes de IA generativa.</p>
-          <div class="page-meta" data-intro><span class="chip"><span class="dot-live"></span>Atualmente na Samsung SDS</span><span class="chip">+2 anos em tecnologia</span><span class="chip chip-ai">LLMs · RAG · Agentes</span></div>
+          <span class="index-mark" data-reveal>04 / 06</span>
+          <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Experiência profissional</span>
+          <h1 class="display" data-split data-i18n="hero.title">Da automação à <em class="serif">engenharia de IA</em>.</h1>
+          <p class="lead" data-reveal data-delay=".1" data-i18n="hero.lead">Comecei no suporte, passei para a automação RPA e hoje, na Samsung SDS, construo agentes de IA com LLMs e RAG, automações em Brity RPA e aplicações em Java Spring Boot.</p>
+          <ol class="xp-path" data-reveal="stagger" data-i18n-attr="aria-label:hero.pathLabel" aria-label="Progressão de carreira">
+            <li><span class="mono">2024</span><span data-i18n="hero.path1">Suporte e Service Desk</span></li>
+            <li><span class="mono">2025</span><span data-i18n="hero.path2">Automação RPA</span></li>
+            <li><span class="mono">2026</span><span data-i18n="hero.path3">IA aplicada + Full Stack</span></li>
+          </ol>
+          <ul class="xp-impact" data-reveal="stagger" data-i18n-attr="aria-label:hero.impactLabel" aria-label="Resultados em números">
+            <li><strong class="xp-imp-n" data-i18n="imp1.n">até 99%</strong><span class="xp-imp-l" data-i18n="imp1.l">menos esforço do time de marketing de um cliente automotivo, com um agente de IA: de 2 semanas para 7 minutos</span></li>
+            <li><strong class="xp-imp-n" data-i18n="imp2.n">1.000+</strong><span class="xp-imp-l" data-i18n="imp2.l">chamados resolvidos por mês no Service Desk</span></li>
+            <li><strong class="xp-imp-n">−20%</strong><span class="xp-imp-l" data-i18n="imp3.l">no tempo médio de resolução de chamados</span></li>
+            <li><strong class="xp-imp-n">+30%</strong><span class="xp-imp-l" data-i18n="imp4.l">de eficiência no Service Desk com um sistema web que desenvolvi</span></li>
+          </ul>
+          <ul class="chips xp-hero-chips" data-reveal="stagger">
+            <li class="pill"><span class="dot-live"></span><span data-i18n="hero.chip1">Atualmente na Samsung SDS</span></li>
+            <li class="pill"><span data-i18n="hero.chip2">+2 anos em tecnologia</span></li>
+            <li class="pill"><span data-i18n="hero.chip3">LLMs · RAG · Agentes de IA</span></li>
+          </ul>
+          <a class="scroll-cue" href="#jornada" data-reveal data-delay=".3"><i></i><span data-i18n="hero.cue">Ver a trajetória</span></a>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <section class="section xp-section" id="jornada" aria-labelledby="tl-title">
         <div class="container">
-          <div class="timeline">
-            <span class="timeline-progress" aria-hidden="true"></span>
-          <article class="card t-item is-current" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/samsungsds_logo.jpg" alt="Logo da Samsung SDS" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                
-                <h3>Desenvolvedor Jr RPA · Full Stack <span class="t-org">· Samsung SDS</span></h3>
-                <div class="t-date"><span class="badge-now"><span class="dot-live"></span>Atualmente</span><span>Abril de 2026 — Atualmente</span></div>
+          <div class="section-head">
+            <span class="eyebrow" data-reveal data-i18n="tl.eyebrow">Trajetória</span>
+            <h2 class="h2" id="tl-title" data-split data-i18n="tl.title">Cada cargo somou <em class="serif">uma camada nova</em>.</h2>
+            <p class="lead" data-reveal data-i18n="tl.lead">Do mais recente ao primeiro. Em cada cargo: stack principal e as entregas mais fortes primeiro.</p>
+          </div>
+
+          <div class="xp-timeline">
+            <div class="xp-rail" aria-hidden="true"><span class="xp-rail-fill"></span><span class="xp-rail-head"></span></div>
+            <ol class="xp-list-root">
+          <li class="xp-item is-current">
+            <span class="xp-year" aria-hidden="true" data-year-parallax>2026</span>
+            <span class="xp-node" aria-hidden="true"><i></i></span>
+            <article class="card xp-card" data-tilt="3" aria-labelledby="job.sds-title">
+              <header class="xp-head">
+                <img class="xp-logo" src="images/samsungsds_logo.jpg" alt="Logo da Samsung SDS" data-i18n-attr="alt:job.sds.alt" width="64" height="64" loading="lazy" />
+                <div class="xp-title">
+                  <div class="xp-kicker"><span class="mono">04</span><span class="xp-now"><span class="dot-live"></span><span data-i18n="now">Atual</span></span></div>
+                  <h3 id="job.sds-title" data-i18n="job.sds.role">Desenvolvedor RPA Jr. &amp; Full Stack Jr.</h3>
+                  <p class="xp-org">Samsung SDS</p>
+                </div>
+                <p class="xp-period mono"><time data-i18n="job.sds.period">Abril de 2026 — atualmente</time></p>
+              </header>
+              <p class="xp-intro" data-i18n="job.sds.intro">Desenvolvo agentes de IA, automações RPA e integrações para clientes corporativos dos setores automotivo e financeiro, do entendimento do problema com o negócio até a produção.</p>
+              <div class="xp-stack">
+                <h4 class="xp-sub" data-i18n="stack">Stack</h4>
+                <ul class="chips xp-tags" aria-label="Stack"><li class="chip" data-i18n="job.sds.tag0">Agentes de IA</li><li class="chip">LLMs</li><li class="chip">RAG</li><li class="chip" data-i18n="job.sds.tag3">Engenharia de prompts</li><li class="chip">AWS Bedrock</li><li class="chip">Google Cloud</li><li class="chip">Brity RPA</li><li class="chip">Python</li><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">Flutter</li><li class="chip">SAP GUI</li><li class="chip" data-i18n="job.sds.tag12">APIs REST</li><li class="chip">Postman</li><li class="chip">Jira · Kanban</li><li class="chip">Git</li></ul>
               </div>
-            </div>
-            <p class="t-intro">Automação, desenvolvimento full stack e engenharia de IA: agentes totalmente personalizados para o negócio, com LLMs, RAG e modelos administrados em Google Cloud e AWS Bedrock.</p>
-            <div class="tags"><span class="tag">Brity RPA</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Flutter</span><span class="tag">Agentes de IA</span><span class="tag">LLMs · GenAI</span><span class="tag">RAG</span><span class="tag">Google Cloud</span><span class="tag">AWS Bedrock</span><span class="tag">APIs REST</span><span class="tag">Postman</span><span class="tag">Jira · Kanban</span><span class="tag">Git</span></div>
-            <details class="t-details" open>
-              <summary>Responsabilidades</summary>
-              <div>
-                <h4>Principais responsabilidades</h4>
-                <ul class="t-list">
-                  <li>Desenvolvimento e sustentação de automações RPA utilizando Brity RPA (Samsung SDS) e Python, garantindo estabilidade, eficiência operacional e melhoria contínua dos processos automatizados.</li>
-                  <li>Atuação como Desenvolvedor Full Stack, realizando o desenvolvimento de APIs REST e integrações entre sistemas utilizando Java Spring Boot no back-end e Flutter no front-end.</li>
-                  <li>Construção de agentes e assistentes de IA generativa em plataformas corporativas de criação de agentes: desenho de prompts, bases de conhecimento e integração com APIs e fluxos de automação — trabalho diretamente ligado à engenharia de IA.</li>
-                  <li>Administração e integração de modelos de IA em Google Cloud e AWS Bedrock, aplicando LLMs e RAG (Retrieval-Augmented Generation) para criar agentes totalmente personalizados para as regras e processos do negócio.</li>
-                  <li>Desenvolvimento e manutenção de aplicações de monitoramento para automações em produção, proporcionando maior disponibilidade, rastreabilidade e visibilidade operacional.</li>
-                  <li>Realização de testes, validações e homologações de APIs utilizando Postman, assegurando qualidade, confiabilidade e conformidade das integrações.</li>
-                  <li>Gestão de demandas por meio de metodologias ágeis, utilizando Jira e Kanban para organização de backlog, priorização de atividades e acompanhamento de entregas.</li>
-                  <li>Controle de versionamento de código com Git, aplicando boas práticas de branching, commits e colaboração em equipe.</li>
-                  <li>Elaboração e manutenção de documentação técnica, promovendo padronização, rastreabilidade e facilidade na sustentação das soluções.</li>
-                  <li>Levantamento e análise de processos junto às áreas de negócio para identificação de oportunidades de automação e otimização operacional.</li>
-                  <li>Aplicação de boas práticas de desenvolvimento, arquitetura, segurança da informação e qualidade de software.</li>
-                </ul>
+              <h4 class="xp-sub" data-i18n="resp">Principais entregas</h4>
+              <ul class="xp-list"><li data-i18n="job.sds.b0">Criei um <strong>agente de inteligência comercial</strong> com <strong>AWS Bedrock + CRM</strong>: análises de vendas, campanhas e inteligência de mercado que levavam 2 semanas passaram a sair em 7 minutos, <strong>reduzindo em 99% o esforço</strong> do time de marketing do cliente.</li><li data-i18n="job.sds.b1">Construo agentes de IA personalizados para as regras de cada negócio, com <strong>RAG</strong> sobre bases de conhecimento e <strong>engenharia de prompts</strong> para respostas precisas e contextualizadas.</li><li data-i18n="job.sds.b2">Administro e integro modelos de IA em <strong>Google Cloud</strong> e <strong>AWS Bedrock</strong>, conectando os agentes a APIs, sistemas corporativos e fluxos de automação.</li><li data-i18n="job.sds.b3">Automatizei com <strong>Brity RPA</strong> a conciliação mensal de inventário entre SAP (Brasil) e ERP (Coreia) para um cliente industrial, <strong>eliminando o trabalho manual</strong> com normalização e validação de dados em duas etapas.</li><li data-i18n="job.sds.b4">Desenvolvi uma aplicação de monitoramento de arquivos críticos com <strong>Java Spring Boot</strong> e <strong>Flutter</strong>, com persistência em banco de dados e alertas automáticos aos clientes.</li><li data-i18n="job.sds.b5">Automatizei processos fiscais e financeiros (notas fiscais, anexos de e-mail e propostas de pagamento) integrados ao <strong>SAP GUI</strong>, reduzindo o esforço manual da operação.</li></ul>
+                  <details class="xp-more">
+                    <summary><span class="xp-more-ic" aria-hidden="true"></span><span data-i18n="job.sds.more">Mais 4 entregas</span></summary>
+                    <ul class="xp-list"><li data-i18n="job.sds.b6">Desenvolvo e homologo <strong>APIs REST</strong> com Postman, garantindo qualidade e confiabilidade das integrações.</li><li data-i18n="job.sds.b7">Criei dashboards de monitoramento e diagnóstico das execuções e capacitei equipes parceiras com documentação técnica e treinamentos.</li><li data-i18n="job.sds.b8">Levanto requisitos e processos com as áreas de negócio para identificar oportunidades de automação.</li><li data-i18n="job.sds.b9">Trabalho em squad com Jira e Kanban, versionamento com Git e boas práticas de arquitetura, segurança da informação e qualidade de software.</li></ul>
+                  </details>
+            </article>
+          </li>
+          <li class="xp-item">
+            <span class="xp-year" aria-hidden="true" data-year-parallax>2025</span>
+            <span class="xp-node" aria-hidden="true"><i></i></span>
+            <article class="card xp-card" data-tilt="3" aria-labelledby="job.rpa-title">
+              <header class="xp-head">
+                <img class="xp-logo" src="images/simpar_logo.jpeg" alt="Logo da SIMPAR" data-i18n-attr="alt:job.rpa.alt" width="64" height="64" loading="lazy" />
+                <div class="xp-title">
+                  <div class="xp-kicker"><span class="mono">03</span></div>
+                  <h3 id="job.rpa-title" data-i18n="job.rpa.role">Desenvolvedor RPA Jr.</h3>
+                  <p class="xp-org">SIMPAR</p>
+                </div>
+                <p class="xp-period mono"><time data-i18n="job.rpa.period">Dezembro de 2025 — Abril de 2026</time></p>
+              </header>
+              <p class="xp-intro" data-i18n="job.rpa.intro">Primeiro cargo como desenvolvedor: automações RPA em produção e os primeiros agentes de IA.</p>
+              <div class="xp-stack">
+                <h4 class="xp-sub" data-i18n="stack">Stack</h4>
+                <ul class="chips xp-tags" aria-label="Stack"><li class="chip">RPA</li><li class="chip">Python</li><li class="chip">JavaScript</li><li class="chip" data-i18n="job.rpa.tag3">Agentes de IA</li><li class="chip">Power BI</li><li class="chip">APIs</li><li class="chip">Azure DevOps</li><li class="chip">Scrum · Kanban</li><li class="chip">Git</li></ul>
               </div>
-            </details>
-          </article>
-          <article class="card t-item" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/simpar_logo.jpeg" alt="Logo da SIMPAR" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                
-                <h3>Desenvolvedor RPA Jr <span class="t-org">· SIMPAR</span></h3>
-                <div class="t-date"><span>Dezembro de 2025 — Abril de 2026</span></div>
+              <h4 class="xp-sub" data-i18n="resp">Principais entregas</h4>
+              <ul class="xp-list"><li data-i18n="job.rpa.b0">Desenvolvi, otimizei e sustentei <strong>automações RPA</strong> e scripts em <strong>Python</strong> e <strong>JavaScript</strong> para rotinas operacionais, com foco em eficiência e redução de erros.</li><li data-i18n="job.rpa.b1">Implementei <strong>agentes de IA</strong> aplicados à automação e ao suporte de processos internos.</li><li data-i18n="job.rpa.b2">Criei dashboards em <strong>Power BI</strong> para monitorar disponibilidade, performance e resultados das automações, e acompanhei KPIs no Azure DevOps.</li><li data-i18n="job.rpa.b3">Integrei sistemas e <strong>APIs</strong> para comunicação entre aplicações e automações, em ambientes virtualizados (VMs).</li></ul>
+                  <details class="xp-more">
+                    <summary><span class="xp-more-ic" aria-hidden="true"></span><span data-i18n="job.rpa.more">Mais 2 entregas</span></summary>
+                    <ul class="xp-list"><li data-i18n="job.rpa.b4">Atuei com Scrum e Kanban em Sprints (User Stories, Features e Tasks), usando Azure Boards e Azure Repos com branching, commits e code review.</li><li data-i18n="job.rpa.b5">Levantei processos com as áreas de negócio para identificar oportunidades de automação e documentei as soluções entregues.</li></ul>
+                  </details>
+            </article>
+          </li>
+          <li class="xp-item">
+            <span class="xp-year" aria-hidden="true" data-year-parallax>2024</span>
+            <span class="xp-node" aria-hidden="true"><i></i></span>
+            <article class="card xp-card" data-tilt="3" aria-labelledby="job.sd-title">
+              <header class="xp-head">
+                <img class="xp-logo" src="images/simpar_logo.jpeg" alt="Logo da SIMPAR" data-i18n-attr="alt:job.sd.alt" width="64" height="64" loading="lazy" />
+                <div class="xp-title">
+                  <div class="xp-kicker"><span class="mono">02</span></div>
+                  <h3 id="job.sd-title" data-i18n="job.sd.role">Analista de Service Desk</h3>
+                  <p class="xp-org">SIMPAR</p>
+                </div>
+                <p class="xp-period mono"><time data-i18n="job.sd.period">Setembro de 2024 — Dezembro de 2025</time></p>
+              </header>
+              <p class="xp-intro" data-i18n="job.sd.intro">Do atendimento à automação: scripts e ferramentas internas que reduziram o tempo de resolução.</p>
+              <div class="xp-stack">
+                <h4 class="xp-sub" data-i18n="stack">Stack</h4>
+                <ul class="chips xp-tags" aria-label="Stack"><li class="chip">Python</li><li class="chip">JavaScript</li><li class="chip">HTML · CSS</li><li class="chip">Jira</li><li class="chip">Active Directory</li><li class="chip">Azure AD</li><li class="chip">SAP</li></ul>
               </div>
-            </div>
-            
-            <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Azure DevOps</span><span class="tag">Power BI</span><span class="tag">Agentes de IA</span><span class="tag">APIs</span><span class="tag">Scrum · Kanban</span><span class="tag">Git</span></div>
-            <details class="t-details">
-              <summary>Responsabilidades</summary>
-              <div>
-                <h4>Principais responsabilidades</h4>
-                <ul class="t-list">
-                  <li>Desenvolvimento e manutenção de scripts em Python e JavaScript para automação de processos e rotinas operacionais.</li>
-                  <li>Criação, otimização e sustentação de automações RPA, com foco em ganho de eficiência, redução de erros e melhoria contínua dos processos.</li>
-                  <li>Atuação com Azure DevOps, utilizando Boards para controle de demandas, organização de backlog e acompanhamento de entregas.</li>
-                  <li>Controle de tempo e planejamento por Sprints, trabalhando com User Stories, Features e Tasks, seguindo práticas ágeis.</li>
-                  <li>Aplicação de metodologias ágeis (Scrum/Kanban) para organização, priorização e entrega contínua de valor.</li>
-                  <li>Versionamento de código utilizando Git, com gerenciamento de repositórios no Azure Repos, seguindo boas práticas de branching, commits e code review.</li>
-                  <li>Desenvolvimento, configuração e manutenção de soluções em ambientes virtualizados (VMs).</li>
-                  <li>Desenvolvimento e implementação de agentes de IA, aplicados à automação e suporte a processos internos.</li>
-                  <li>Integração de sistemas e APIs para comunicação entre aplicações e automações.</li>
-                  <li>Criação de dashboards no Power BI para monitoramento das automações, análise de performance, disponibilidade e resultados operacionais.</li>
-                  <li>Definição e acompanhamento de indicadores (KPIs) diretamente no Azure DevOps, apoiando a gestão de produtividade, fluxo de trabalho e qualidade das entregas.</li>
-                  <li>Análise de processos junto às áreas de negócio para identificação de oportunidades de automação e melhoria contínua.</li>
-                  <li>Elaboração de documentação técnica das soluções desenvolvidas, garantindo padronização, rastreabilidade e fácil manutenção.</li>
-                  <li>Suporte, monitoramento e sustentação das automações em produção, realizando correções, ajustes e melhorias contínuas.</li>
-                  <li>Aplicação de boas práticas de desenvolvimento, segurança e qualidade de código.</li>
-                </ul>
+              <h4 class="xp-sub" data-i18n="resp">Principais entregas</h4>
+              <ul class="xp-list"><li data-i18n="job.sd.b0">Resolvi <strong>mais de 1.000 chamados por mês</strong> e implementei melhorias que <strong>reduziram em 20% o tempo médio de resolução</strong>.</li><li data-i18n="job.sd.b1">Desenvolvi a Ficha do Colaborador, sistema web de cadastro de colaboradores (HTML, CSS e JavaScript) que <strong>aumentou em 30% a eficiência do Service Desk</strong>.</li><li data-i18n="job.sd.b2">Criei scripts em <strong>Python</strong> e <strong>JavaScript</strong> para automação de processos e instaladores automáticos de softwares corporativos (Power BI, Docker, VS Code, Office, Node.js, MySQL).</li><li data-i18n="job.sd.b3">Automatizei chamados no <strong>Jira</strong> e administrei acessos e identidades no Active Directory e Azure AD, com suporte a consultas no SAP.</li></ul>
+            </article>
+          </li>
+          <li class="xp-item">
+            <span class="xp-year xp-year-minor mono" aria-hidden="true" data-i18n="job.est.start">mar. 2024</span>
+
+            <span class="xp-node" aria-hidden="true"><i></i></span>
+            <article class="card xp-card" data-tilt="3" aria-labelledby="job.est-title">
+              <header class="xp-head">
+                <img class="xp-logo" src="images/tecnocomp_tecnologia_logo.jpeg" alt="Logo da Tecnocomp" data-i18n-attr="alt:job.est.alt" width="64" height="64" loading="lazy" />
+                <div class="xp-title">
+                  <div class="xp-kicker"><span class="mono">01</span></div>
+                  <h3 id="job.est-title" data-i18n="job.est.role">Estagiário de Tecnologia <span class="xp-role-sub"><span class="xp-role-dot">· </span>Service Desk</span></h3>
+                  <p class="xp-org">Tecnocomp <span class="xp-via" data-i18n="job.est.via">· alocado na SIMPAR</span></p>
+                </div>
+                <p class="xp-period mono"><time data-i18n="job.est.period">Março de 2024 — Setembro de 2024</time></p>
+              </header>
+              <div class="xp-stack">
+                <h4 class="xp-sub" data-i18n="stack">Stack</h4>
+                <ul class="chips xp-tags" aria-label="Stack"><li class="chip" data-i18n="job.est.tag0">Suporte técnico</li><li class="chip">Azure</li><li class="chip">Active Directory</li><li class="chip">Jira</li><li class="chip">TeamViewer</li></ul>
               </div>
-            </details>
-          </article>
-          <article class="card t-item" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/simpar_logo.jpeg" alt="Logo da SIMPAR" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                
-                <h3>Analista de Service Desk <span class="t-org">· SIMPAR</span></h3>
-                <div class="t-date"><span>Setembro de 2024 — Dezembro de 2025</span></div>
-              </div>
-            </div>
-            
-            <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">SAP</span><span class="tag">Azure AD</span><span class="tag">Jira</span><span class="tag">HTML · CSS</span></div>
-            <details class="t-details">
-              <summary>Responsabilidades</summary>
-              <div>
-                <h4>Principais responsabilidades</h4>
-                <ul class="t-list">
-                  <li>Desenvolvimento de scripts em Python e JavaScript para automação de processos.</li>
-                  <li>Criação de instaladores automáticos para softwares corporativos (Power BI, Docker, VS Code, Office, Node.js, MySQL).</li>
-                  <li>Suporte a consultas no SAP 760 e gerenciamento de acessos em Azure Active Directory.</li>
-                  <li>Automação de chamados no Jira, utilizando HTML, CSS e JavaScript.</li>
-                  <li>Resolução de +1000 chamados mensais, com foco em redução de tempo médio de atendimento.</li>
-                  <li>Administração de acessos e identidades em Active Directory e Azure.</li>
-                  <li>Atendimento remoto via TeamViewer, Jira e Teams.</li>
-                  <li>Implementação de melhorias que reduziram em 20% o tempo médio de resolução.</li>
-                  <li>Desenvolvimento do Projeto Ficha de Colaboradores, aumentando em 30% a eficiência do Service Desk.</li>
-                </ul>
-              </div>
-            </details>
-          </article>
-          <article class="card t-item" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/tecnocomp_tecnologia_logo.jpeg" alt="Logo da Tecnocomp" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                
-                <h3>Estagiário de Tecnologia · Service Desk <span class="t-org">· SIMPAR</span></h3>
-                <div class="t-date"><span>Março de 2024 — Outubro de 2024</span></div>
-              </div>
-            </div>
-            
-            <div class="tags"><span class="tag">Suporte Técnico</span><span class="tag">Azure</span><span class="tag">Active Directory</span><span class="tag">Jira</span><span class="tag">TeamViewer</span></div>
-            <details class="t-details">
-              <summary>Responsabilidades</summary>
-              <div>
-                <h4>Principais responsabilidades</h4>
-                <ul class="t-list">
-                  <li>Suporte técnico para usuários da Simpar, realizando diagnósticos e manutenção de sistemas.</li>
-                  <li>Configuração de dispositivos e gerenciamento de acessos em ambientes híbridos Azure.</li>
-                  <li>Contribuição em automação de processos internos, otimizando fluxo de atendimento.</li>
-                  <li>Utilização de ferramentas como Jira, Active Directory e Azure.</li>
-                  <li>Diagnósticos remotos via TeamViewer.</li>
-                  <li>Documentação precisa de chamados e colaboração com equipes internas.</li>
-                </ul>
-              </div>
-            </details>
-          </article>
+              <h4 class="xp-sub" data-i18n="resp">Principais entregas</h4>
+              <ul class="xp-list"><li data-i18n="job.est.b0">Prestei suporte técnico, diagnóstico e manutenção de sistemas para os usuários da SIMPAR, inclusive remoto via TeamViewer.</li><li data-i18n="job.est.b1">Configurei dispositivos e gerenciei acessos em ambiente híbrido <strong>Azure</strong> e <strong>Active Directory</strong>.</li><li data-i18n="job.est.b2">Contribuí na <strong>automação de processos internos</strong>, otimizando o fluxo de atendimento.</li><li data-i18n="job.est.b3">Documentei chamados no Jira em colaboração com as equipes internas.</li></ul>
+            </article>
+          </li>
+            </ol>
+            <p class="xp-origin mono" data-reveal><span class="xp-origin-dot" aria-hidden="true"></span><span data-i18n="tl.start">Ponto de partida · 2024</span></p>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-big">
-          <h2>Tem um problema difícil? <em>Me conta.</em></h2>
-          <a class="btn btn-primary" href="contato.html">Falar comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-        <div class="footer-grid">
-          <div>
-            <h4>Felipe Soeiro Lopes</h4>
-            <p>Desenvolvedor de IA, RPA e Full Stack. Agentes de IA, automação e dados transformando a forma de trabalhar.</p>
-            <div class="socials" style="margin-top:1.4rem">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-          </div>
-          <div>
-            <h4>Navegação</h4>
-            <nav class="footer-links" aria-label="Rodapé">
-              <a href="index.html">Início</a>
-              <a href="projetos.html">Projetos</a>
-              <a href="formacoes.html">Formações</a>
-              <a href="experiencia.html">Experiências</a>
-              <a href="depoimentos.html">Depoimentos</a>
-              <a href="contato.html">Contato</a>
-            </nav>
-          </div>
-          <div>
-            <h4>Contato</h4>
-            <div class="footer-links">
-              <a href="mailto:felipesoeiro.contato@outlook.com.br">E-mail</a>
-              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://wa.me/5511955558936" target="_blank" rel="noopener">WhatsApp</a>
-              <a href="path/CV_FELIPESLOPES.pdf" download>Currículo PT-BR (PDF)</a>
-              <a href="path/CV_FELIPESLOPES_EN.pdf" download>Resume English (PDF)</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>© 2026 Felipe Soeiro Lopes — todos os direitos reservados.</p>
-          <p>Feito à mão com HTML, CSS, JavaScript e Motion.</p>
-        </div>
-      </div>
-    </footer>
+    <footer data-site-footer></footer>
 
-    <a href="#conteudo" class="to-top" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    <script type="application/json" id="i18n-page">
+    {
+      "pt": {
+        "meta.title": "Experiência: IA, RPA e Full Stack · Felipe Soeiro Lopes",
+        "meta.description": "Experiência de Felipe Soeiro Lopes: Desenvolvedor RPA e Full Stack na Samsung SDS, criando agentes de IA com LLMs, RAG, AWS Bedrock e Google Cloud, automações Brity RPA e apps Java Spring Boot. Antes, RPA e Service Desk na SIMPAR."
+      },
+      "en": {
+        "meta.title": "Experience: AI Engineering, RPA & Full Stack · Felipe Soeiro Lopes",
+        "meta.description": "Felipe Soeiro Lopes's experience: RPA & Full Stack Developer at Samsung SDS, building AI agents with LLMs, RAG, AWS Bedrock and Google Cloud, Brity RPA automations and Java Spring Boot apps. Previously RPA and Service Desk at SIMPAR.",
+        "hero.eyebrow": "Work experience",
+        "hero.title": "From automation to <em class=\"serif\">AI engineering</em>.",
+        "hero.lead": "I started in IT support, moved into RPA automation and now, at Samsung SDS, build AI agents with LLMs and RAG, Brity RPA automations and Java Spring Boot applications.",
+        "hero.pathLabel": "Career progression",
+        "hero.path1": "IT support & Service Desk",
+        "hero.path2": "RPA automation",
+        "hero.path3": "Applied AI + Full Stack",
+        "hero.impactLabel": "Results in numbers",
+        "imp1.n": "up to 99%",
+        "imp1.l": "less effort for an automotive client's marketing team with an AI agent: from 2 weeks to 7 minutes",
+        "imp2.n": "1,000+",
+        "imp2.l": "tickets resolved per month on the Service Desk",
+        "imp3.l": "average ticket resolution time",
+        "imp4.l": "Service Desk efficiency from a web app I built",
+        "hero.chip1": "Currently at Samsung SDS",
+        "hero.chip2": "2+ years in tech",
+        "hero.chip3": "LLMs · RAG · AI agents",
+        "hero.cue": "See the timeline",
+        "tl.eyebrow": "Timeline",
+        "tl.title": "Each role added <em class=\"serif\">a new layer</em>.",
+        "tl.lead": "Most recent first. For each role: core stack, then the strongest work first.",
+        "tl.start": "Starting point · 2024",
+        "now": "Current",
+        "stack": "Stack",
+        "resp": "Key achievements",
 
-    <script src="vendor/motion.js"></script>
-    <script src="site.js"></script>
+        "job.sds.role": "Junior RPA &amp; Full Stack Developer",
+        "job.sds.period": "April 2026 — present",
+        "job.sds.alt": "Samsung SDS logo",
+        "job.sds.intro": "I build AI agents, RPA automations and integrations for enterprise clients in the automotive and financial-services sectors, from understanding the business problem all the way to production.",
+        "job.sds.tag0": "AI agents",
+        "job.sds.tag3": "Prompt engineering",
+        "job.sds.tag12": "REST APIs",
+        "job.sds.b0": "Built a <strong>sales-intelligence AI agent</strong> on <strong>AWS Bedrock + CRM</strong>: sales, campaign and market-intelligence analyses that took 2 weeks now come out in 7 minutes, <strong>cutting the client marketing team's effort by 99%</strong>.",
+        "job.sds.b1": "Build AI agents tailored to each business's rules, using <strong>RAG</strong> over knowledge bases and <strong>prompt engineering</strong> for accurate, context-aware answers.",
+        "job.sds.b2": "Manage and integrate AI models on <strong>Google Cloud</strong> and <strong>AWS Bedrock</strong>, connecting agents to APIs, enterprise systems and automation workflows.",
+        "job.sds.b3": "Automated a monthly inventory reconciliation between SAP (Brazil) and an ERP (South Korea) for an industrial client with <strong>Brity RPA</strong>, <strong>eliminating manual work</strong> through two-step data normalization and validation.",
+        "job.sds.b4": "Developed a critical-file monitoring app with <strong>Java Spring Boot</strong> and <strong>Flutter</strong>, with database persistence and automatic client alerts.",
+        "job.sds.b5": "Automated tax and finance workflows (invoices, e-mail attachments and payment proposals) integrated with <strong>SAP GUI</strong>, reducing manual effort.",
+        "job.sds.more": "4 more achievements",
+        "job.sds.b6": "Develop and validate <strong>REST APIs</strong> with Postman, keeping integrations reliable and high quality.",
+        "job.sds.b7": "Created execution-monitoring and diagnostic dashboards and trained partner teams through technical documentation and workshops.",
+        "job.sds.b8": "Gather requirements and map processes with business teams to find automation opportunities.",
+        "job.sds.b9": "Work in an agile squad with Jira and Kanban, Git version control and best practices in architecture, information security and software quality.",
+
+        "job.rpa.role": "Junior RPA Developer",
+        "job.rpa.period": "December 2025 — April 2026",
+        "job.rpa.alt": "SIMPAR logo",
+        "job.rpa.intro": "First developer role: production RPA automations and my first AI agents.",
+        "job.rpa.tag3": "AI agents",
+        "job.rpa.b0": "Developed, optimized and maintained <strong>RPA automations</strong> and <strong>Python</strong> and <strong>JavaScript</strong> scripts for operational routines, focused on efficiency and fewer errors.",
+        "job.rpa.b1": "Implemented <strong>AI agents</strong> to automate and support internal processes.",
+        "job.rpa.b2": "Built <strong>Power BI</strong> dashboards to monitor automation availability, performance and results, and tracked KPIs in Azure DevOps.",
+        "job.rpa.b3": "Integrated systems and <strong>APIs</strong> to connect applications and automations in virtualized environments (VMs).",
+        "job.rpa.more": "2 more achievements",
+        "job.rpa.b4": "Worked with Scrum and Kanban in Sprints (User Stories, Features and Tasks), using Azure Boards and Azure Repos with branching, commits and code review.",
+        "job.rpa.b5": "Mapped processes with business teams to find automation opportunities and documented the solutions delivered.",
+
+        "job.sd.role": "Service Desk Analyst",
+        "job.sd.period": "September 2024 — December 2025",
+        "job.sd.alt": "SIMPAR logo",
+        "job.sd.intro": "From support to automation: scripts and internal tools that cut resolution time.",
+        "job.sd.b0": "Resolved <strong>1,000+ tickets per month</strong> and shipped improvements that <strong>cut average resolution time by 20%</strong>.",
+        "job.sd.b1": "Built Employee Record, a web-based employee registration system (HTML, CSS and JavaScript) that <strong>increased Service Desk efficiency by 30%</strong>.",
+        "job.sd.b2": "Wrote <strong>Python</strong> and <strong>JavaScript</strong> scripts for process automation and automated installers for corporate software (Power BI, Docker, VS Code, Office, Node.js, MySQL).",
+        "job.sd.b3": "Automated <strong>Jira</strong> tickets and managed access and identities in Active Directory and Azure AD, supporting SAP queries.",
+
+        "job.est.start": "Mar 2024",
+        "job.est.role": "IT Intern <span class=\"xp-role-sub\"><span class=\"xp-role-dot\">· </span>Service Desk</span>",
+        "job.est.period": "March 2024 — September 2024",
+        "job.est.via": "· placed at SIMPAR",
+        "job.est.alt": "Tecnocomp logo",
+        "job.est.tag0": "Tech support",
+        "job.est.b0": "Provided technical support, diagnostics and system maintenance for SIMPAR users, including remote support via TeamViewer.",
+        "job.est.b1": "Set up devices and managed access in a hybrid <strong>Azure</strong> and <strong>Active Directory</strong> environment.",
+        "job.est.b2": "Helped <strong>automate internal processes</strong>, streamlining the support workflow.",
+        "job.est.b3": "Documented tickets in Jira in close collaboration with internal teams."
+      }
+    }
+    </script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="assets/js/core.js" defer></script>
+    <script type="module" src="assets/js/scene.min.js"></script>
+    <script src="assets/js/experiencia.js" defer></script>
   </body>
 </html>

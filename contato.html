@@ -3,183 +3,203 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contato · Felipe Soeiro Lopes</title>
-    <meta name="description" content="Fale com Felipe Soeiro Lopes por e-mail, LinkedIn ou WhatsApp." />
+    <title>Contato · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA</title>
+    <meta name="description" content="Contato de Felipe Soeiro Lopes, Desenvolvedor Full Stack e RPA com foco em Engenharia de IA (LLMs, RAG, agentes de IA) na Samsung SDS. E-mail, LinkedIn, WhatsApp e currículo em PDF (PT e EN)." />
     <meta name="author" content="Felipe Soeiro Lopes" />
-    <meta name="theme-color" content="#04060c" />
+    <meta name="theme-color" content="#05060a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Contato | Felipe Soeiro Lopes" />
-    <meta property="og:description" content="Fale com Felipe Soeiro Lopes por e-mail, LinkedIn ou WhatsApp." />
+    <meta property="og:title" content="Contato · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA" />
+    <meta property="og:description" content="E-mail, LinkedIn, WhatsApp e currículo em PDF de Felipe Soeiro Lopes, Desenvolvedor Full Stack e RPA com foco em IA." />
     <meta property="og:image" content="https://felipesoeirolopes.github.io/images/felipe-foto.jpg" />
     <meta property="og:url" content="https://felipesoeirolopes.github.io/contato.html" />
     <meta property="og:locale" content="pt_BR" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/png" href="images/felpsdevsemfundo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/core.css" />
+    <link rel="stylesheet" href="assets/css/contato.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="backdrop" aria-hidden="true"><span class="aurora aurora-1"></span><span class="aurora aurora-2"></span><span class="aurora aurora-3"></span></div>
+  <body data-page="contato">
+    <canvas id="scene3d" data-scene="globe" aria-hidden="true"></canvas>
+    <div class="stage-vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="brand">
-          <button class="brand-logo" id="logoSecreta" type="button" aria-label="Abrir FelpsDev Arcade (easter egg)" title="FelpsDev Arcade">
-            <img src="images/felpsdevsemfundo.png" alt="" width="40" height="40" />
-          </button>
-          <a class="brand-text" href="index.html">
-            <strong>Felipe Lopes<span aria-hidden="true">.</span></strong>
-            <small>RPA · FULL STACK · IA</small>
-          </a>
-        </div>
-        <ul class="nav-links">
-            <li class="nav-indicator" role="presentation" aria-hidden="true"></li>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="formacoes.html">Formações</a></li>
-            <li><a href="experiencia.html">Experiências</a></li>
-            <li><a href="depoimentos.html">Depoimentos</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="contato.html" aria-current="page">Vamos conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel"><span class="menu-text">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-      </nav>
-    </header>
-
-    <div class="mobile-panel" id="mobile-panel">
-      <ol>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="formacoes.html">Formações</a></li>
-          <li><a href="experiencia.html">Experiências</a></li>
-          <li><a href="depoimentos.html">Depoimentos</a></li>
-          <li><a href="contato.html" aria-current="page">Contato</a></li>
-      </ol>
-      <div class="mobile-foot">
-        <div class="cv-menu">
-              <button class="btn btn-ghost btn-down cv-toggle" type="button" aria-expanded="false" aria-haspopup="dialog">Baixar currículo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-            </div>
-        <div class="socials">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-      </div>
-    </div>
+    <header data-site-header></header>
 
     <main id="conteudo">
-      <section class="page-hero">
-        <div class="container contact-hero">
-          <div>
-            <span class="eyebrow" data-intro>Contato</span>
-            <h1 class="h-page">Vamos <em>conversar?</em></h1>
-            <p class="lead" data-intro>Parceria, oportunidade, dúvida ou só um papo sobre tecnologia — escolha o canal que preferir e me mande um “olá”. Prometo responder o mais rápido possível.</p>
-          </div>
-          <div class="contact-photo" data-intro>
-            <img src="images/felipe-foto.jpg" alt="Foto de Felipe Soeiro Lopes" width="200" height="200" />
-            <span class="chip"><span class="dot-live"></span>Online</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" style="padding-top:0">
+      <section class="page-hero contact-hero" data-hero>
         <div class="container">
-          <div class="contact-grid">
-            <article class="card contact-card is-primary" data-reveal>
-              <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></span>
-              <div>
-                <h3>E-mail</h3>
-                <p class="contact-value">felipesoeiro.contato@outlook.com.br</p>
-              </div>
-              <div class="contact-actions">
-                <a href="mailto:felipesoeiro.contato@outlook.com.br" class="btn btn-primary">Enviar e-mail <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                <button class="btn btn-ghost copy-btn" type="button" data-copy="felipesoeiro.contato@outlook.com.br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copiar</span></button>
-              </div>
-            </article>
-
-            <article class="card contact-card" data-reveal>
-              <span class="icon-box"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></span>
-              <h3>LinkedIn</h3>
-              <p>Vamos nos conectar e expandir nossa rede profissional.</p>
-              <div class="contact-actions"><a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" class="btn btn-ghost">Conectar no LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
-            </article>
-
-            <article class="card contact-card" data-reveal>
-              <span class="icon-box"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
-              <h3>WhatsApp</h3>
-              <p>Prefere algo mais direto? Pode chamar, respondo rapidinho.</p>
-              <div class="contact-actions"><a href="https://wa.me/5511955558936" target="_blank" rel="noopener" class="btn btn-ghost">Conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
-            </article>
-
-            <article class="card contact-card" data-reveal>
-              <span class="icon-box"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></span>
-              <h3>GitHub</h3>
-              <p>Veja o código dos meus projetos, estudos e experimentos.</p>
-              <div class="contact-actions"><a href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" class="btn btn-ghost">Ver repositórios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
-            </article>
+          <span class="index-mark" data-reveal>06 / 06</span>
+          <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Contato</span>
+          <h1 class="display" data-split data-i18n="hero.title">Vamos <em class="serif">conversar</em>.</h1>
+          <p class="lead" data-reveal data-delay=".1" data-i18n="hero.lead">Desenvolvedor Full Stack e RPA com foco em Engenharia de IA na Samsung SDS. Para oportunidades, projetos ou um papo sobre tecnologia, o e-mail é o caminho mais rápido: respondo em até 24h úteis.</p>
+          <div class="btn-row hero-actions" data-reveal data-delay=".15">
+            <a href="mailto:felipesoeiro.contato@outlook.com.br" class="btn btn-primary"><span data-i18n="ch.mail.btn">Enviar e-mail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" class="btn btn-ghost"><span>LinkedIn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="path/CV_FELIPESLOPES.pdf" download class="btn btn-ghost" data-i18n-attr="href:hero.cvHref"><span data-i18n="hero.cvBtn">Currículo PDF</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
           </div>
-
-          <div class="contact-info">
-            <div class="card info-item" data-reveal="fade"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Resposta em até 24h</strong><span>Em dias úteis</span></div></div>
-            <div class="card info-item" data-reveal="fade"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>São Paulo · Brasil</strong><span>Remoto, híbrido ou presencial</span></div></div>
-            <div class="card info-item" data-reveal="fade"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><strong>Português</strong><span>Aberto a novas conexões</span></div></div>
+          <div class="me-pill" data-reveal data-delay=".2">
+            <img src="images/felipe-foto.jpg" alt="Foto de Felipe Soeiro Lopes, Desenvolvedor Full Stack, RPA e IA" data-i18n-attr="alt:hero.photoAlt" width="52" height="52" />
+            <span class="me-meta">
+              <strong>Felipe Soeiro Lopes</strong>
+              <span class="mono"><span class="dot-live"></span><span data-i18n="hero.where">São Paulo, Brasil</span> · <time id="localTime">--:--</time> BRT</span>
+            </span>
           </div>
         </div>
       </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-big">
-          <h2>Tem um problema difícil? <em>Me conta.</em></h2>
-          <a class="btn btn-primary" href="contato.html">Falar comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <!-- E-MAIL GIGANTE (momento memorável) -->
+      <section class="section-tight mail-wrap" aria-labelledby="mail-title">
+        <div class="container">
+          <p class="eyebrow" id="mail-title" data-reveal data-i18n="mail.eyebrow">O jeito mais rápido</p>
+          <button class="mail-big" type="button" data-copy="felipesoeiro.contato@outlook.com.br" data-reveal aria-describedby="mail-hint">
+            <span class="mail-line">felipesoeiro.contato</span><span class="mail-line mail-domain">@outlook.com.br</span>
+            <span class="mail-hint mono" id="mail-hint"><span class="mail-hint-idle" data-i18n="mail.hint">Clique para copiar</span><span class="mail-hint-done" data-i18n="copy.done">Copiado!</span></span>
+          </button>
         </div>
-        <div class="footer-grid">
-          <div>
-            <h4>Felipe Soeiro Lopes</h4>
-            <p>Desenvolvedor de IA, RPA e Full Stack. Agentes de IA, automação e dados transformando a forma de trabalhar.</p>
-            <div class="socials" style="margin-top:1.4rem">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </section>
+
+      <!-- CANAIS -->
+      <section class="section ch-section" aria-labelledby="ch-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-reveal data-i18n="ch.eyebrow">Canais</span>
+            <h2 class="h1" id="ch-title" data-split data-i18n="ch.title">Escolha <em class="serif">por onde</em>.</h2>
           </div>
+
+          <div class="channels" data-reveal="stagger">
+            <article class="card channel is-mail" data-tilt="4">
+              <div class="ch-top"><span class="ch-icon" data-icon="mail"></span><span class="ch-tag mono" data-i18n="ch.mail.tag">Recomendado</span></div>
+              <h3>E-mail</h3>
+              <p class="ch-value mono">felipesoeiro.contato<wbr>@outlook.com.br</p>
+              <p class="ch-desc" data-i18n="ch.mail.desc">Para oportunidades, propostas e projetos. Respondo em até 24h úteis.</p>
+              <div class="ch-actions">
+                <a href="mailto:felipesoeiro.contato@outlook.com.br" class="btn btn-primary"><span data-i18n="ch.mail.btn">Enviar e-mail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <button class="btn btn-ghost copy-btn" type="button" data-copy="felipesoeiro.contato@outlook.com.br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="copy-label" data-i18n="copy.btn">Copiar</span></button>
+              </div>
+            </article>
+
+            <a class="card channel" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" data-tilt="4">
+              <div class="ch-top"><span class="ch-icon" data-icon="linkedin"></span><span class="ch-go" data-icon="arrow"></span></div>
+              <h3>LinkedIn</h3>
+              <p class="ch-value mono">in/felipesoeirolopes</p>
+              <p class="ch-desc" data-i18n="ch.li.desc">Histórico profissional completo e as 8 recomendações públicas.</p>
+              <span class="ch-link" data-i18n="ch.li.btn">Conectar no LinkedIn</span>
+            </a>
+
+            <a class="card channel" href="https://wa.me/5511955558936" target="_blank" rel="noopener" data-tilt="4">
+              <div class="ch-top"><span class="ch-icon" data-icon="whatsapp"></span><span class="ch-go" data-icon="arrow"></span></div>
+              <h3>WhatsApp</h3>
+              <p class="ch-value mono">+55 11 95555-8936</p>
+              <p class="ch-desc" data-i18n="ch.wa.desc">Para algo mais direto. Pode chamar por mensagem.</p>
+              <span class="ch-link" data-i18n="ch.wa.btn">Conversar</span>
+            </a>
+
+            <a class="card channel" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" data-tilt="4">
+              <div class="ch-top"><span class="ch-icon" data-icon="github"></span><span class="ch-go" data-icon="arrow"></span></div>
+              <h3>GitHub</h3>
+              <p class="ch-value mono">FelipeSoeiroLopes</p>
+              <p class="ch-desc" data-i18n="ch.gh.desc">Veja o código dos meus projetos, estudos e experimentos.</p>
+              <span class="ch-link" data-i18n="ch.gh.btn">Ver repositórios</span>
+            </a>
           </div>
-          <div>
-            <h4>Navegação</h4>
-            <nav class="footer-links" aria-label="Rodapé">
-              <a href="index.html">Início</a>
-              <a href="projetos.html">Projetos</a>
-              <a href="formacoes.html">Formações</a>
-              <a href="experiencia.html">Experiências</a>
-              <a href="depoimentos.html">Depoimentos</a>
-              <a href="contato.html">Contato</a>
-            </nav>
-          </div>
-          <div>
-            <h4>Contato</h4>
-            <div class="footer-links">
-              <a href="mailto:felipesoeiro.contato@outlook.com.br">E-mail</a>
-              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://wa.me/5511955558936" target="_blank" rel="noopener">WhatsApp</a>
-              <a href="path/CV_FELIPESLOPES.pdf" download>Currículo PT-BR (PDF)</a>
-              <a href="path/CV_FELIPESLOPES_EN.pdf" download>Resume English (PDF)</a>
+
+          <!-- INFO + CURRÍCULO -->
+          <div class="facts" data-reveal="stagger">
+            <div class="fact">
+              <span class="fact-k mono" data-i18n="facts.reply.k">Resposta</span>
+              <strong data-i18n="facts.reply.v">Em até 24h</strong>
+              <span data-i18n="facts.reply.s">Em dias úteis</span>
+            </div>
+            <div class="fact">
+              <span class="fact-k mono" data-i18n="facts.where.k">Base</span>
+              <strong data-i18n="facts.where.v">São Paulo · Brasil</strong>
+              <span data-i18n="facts.where.s">Moro em Mogi das Cruzes e trabalho em São Paulo · remoto, híbrido ou presencial</span>
+            </div>
+            <div class="fact">
+              <span class="fact-k mono" data-i18n="facts.lang.k">Idiomas</span>
+              <strong data-i18n="facts.lang.v">Português nativo</strong>
+              <span data-i18n="facts.lang.s">Inglês técnico (leitura e escrita) · conversação básica, em evolução</span>
+            </div>
+            <div class="fact fact-cv">
+              <span class="fact-k mono" data-i18n="facts.cv.k">Currículo</span>
+              <div class="cv-links">
+                <a href="path/CV_FELIPESLOPES.pdf" download class="btn btn-ghost btn-sm" aria-label="Baixar currículo em português (PDF)" data-i18n-attr="aria-label:facts.cv.ptLabel"><span>PDF · PT</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+                <a href="path/CV_FELIPESLOPES_EN.pdf" download class="btn btn-ghost btn-sm" aria-label="Baixar currículo em inglês (PDF)" data-i18n-attr="aria-label:facts.cv.enLabel"><span>PDF · EN</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+              </div>
+              <span data-i18n="facts.cv.s">Download direto, em português ou inglês</span>
             </div>
           </div>
         </div>
-        <div class="footer-bottom">
-          <p>© 2026 Felipe Soeiro Lopes — todos os direitos reservados.</p>
-          <p>Feito à mão com HTML, CSS, JavaScript e Motion.</p>
-        </div>
-      </div>
-    </footer>
+      </section>
 
-    <a href="#conteudo" class="to-top" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      <div class="sr-only" aria-live="polite" id="copyStatus"></div>
+    </main>
 
-    <script src="vendor/motion.js"></script>
-    <script src="site.js"></script>
+    <footer data-site-footer></footer>
+
+    <script type="application/json" id="i18n-page">
+    {
+      "pt": {
+        "meta.title": "Contato · Felipe Soeiro Lopes · Desenvolvedor Full Stack, RPA e IA",
+        "meta.description": "Contato de Felipe Soeiro Lopes, Desenvolvedor Full Stack e RPA com foco em Engenharia de IA (LLMs, RAG, agentes de IA) na Samsung SDS. E-mail, LinkedIn, WhatsApp e currículo em PDF (PT e EN).",
+        "hero.cvHref": "path/CV_FELIPESLOPES.pdf",
+        "copy.done": "Copiado!",
+        "copy.btn": "Copiar",
+        "copy.status": "E-mail copiado para a área de transferência.",
+        "copy.fail": "Não consegui copiar. Selecione o e-mail manualmente."
+      },
+      "en": {
+        "meta.title": "Contact · Felipe Soeiro Lopes · Full Stack, RPA & AI Developer",
+        "meta.description": "Contact Felipe Soeiro Lopes, Full Stack and RPA Developer focused on AI Engineering (LLMs, RAG, AI agents) at Samsung SDS. Email, LinkedIn, WhatsApp and résumé PDF (English and Portuguese).",
+        "hero.cvHref": "path/CV_FELIPESLOPES_EN.pdf",
+        "hero.cvBtn": "Résumé PDF",
+        "hero.eyebrow": "Contact",
+        "hero.title": "Let's <em class=\"serif\">talk</em>.",
+        "hero.lead": "Full Stack and RPA Developer focused on AI Engineering at Samsung SDS. For opportunities, projects or a chat about tech, email is the fastest way: I reply within 24 business hours.",
+        "hero.photoAlt": "Photo of Felipe Soeiro Lopes, Full Stack, RPA and AI Developer",
+        "hero.where": "São Paulo, Brazil",
+        "mail.eyebrow": "The fastest way",
+        "mail.hint": "Click to copy",
+        "copy.done": "Copied!",
+        "copy.btn": "Copy",
+        "copy.status": "Email copied to clipboard.",
+        "copy.fail": "Couldn't copy. Please select the email manually.",
+        "ch.eyebrow": "Channels",
+        "ch.title": "Pick <em class=\"serif\">your channel</em>.",
+        "ch.mail.tag": "Recommended",
+        "ch.mail.desc": "For opportunities, proposals and projects. I reply within 24 business hours.",
+        "ch.mail.btn": "Send an email",
+        "ch.wa.desc": "For something more direct. Feel free to message me.",
+        "ch.wa.btn": "Start a chat",
+        "ch.li.desc": "Full work history and all 8 public recommendations.",
+        "ch.li.btn": "Connect on LinkedIn",
+        "ch.gh.desc": "Browse the code behind my projects, studies and experiments.",
+        "ch.gh.btn": "See repositories",
+        "facts.reply.k": "Reply",
+        "facts.reply.v": "Within 24h",
+        "facts.reply.s": "On business days",
+        "facts.where.k": "Based in",
+        "facts.where.v": "São Paulo · Brazil",
+        "facts.where.s": "Live in Mogi das Cruzes, work in São Paulo · remote, hybrid or on-site",
+        "facts.lang.k": "Languages",
+        "facts.lang.v": "Portuguese (native)",
+        "facts.lang.s": "English: strong technical reading and writing · basic conversation, improving",
+        "facts.cv.k": "Résumé",
+        "facts.cv.s": "Direct download, in English or Portuguese",
+        "facts.cv.ptLabel": "Download résumé in Portuguese (PDF)",
+        "facts.cv.enLabel": "Download résumé in English (PDF)"
+      }
+    }
+    </script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="assets/js/core.js" defer></script>
+    <script type="module" src="assets/js/scene.min.js"></script>
+    <script src="assets/js/contato.js" defer></script>
   </body>
 </html>

@@ -3,227 +3,392 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Formações · Felipe Soeiro Lopes</title>
-    <meta name="description" content="Formação de Felipe Soeiro Lopes: Pós-graduação em Inteligência Artificial na FIAP e Análise e Desenvolvimento de Sistemas na UMC." />
+    <title>Formação · Pós em IA (FIAP) e ADS (UMC) · Felipe Soeiro Lopes</title>
+    <meta name="description" content="Formação de Felipe Soeiro Lopes: Pós-graduação (lato sensu) em Inteligência Artificial para Desenvolvedores na FIAP, com previsão jan/2027 (LLMs, RAG, Machine Learning, NLP), e Tecnólogo em Análise e Desenvolvimento de Sistemas pela UMC, concluído em 2025." />
     <meta name="author" content="Felipe Soeiro Lopes" />
-    <meta name="theme-color" content="#04060c" />
+    <meta name="theme-color" content="#05060a" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Formações | Felipe Soeiro Lopes" />
-    <meta property="og:description" content="Formação de Felipe Soeiro Lopes: Pós-graduação em Inteligência Artificial na FIAP e Análise e Desenvolvimento de Sistemas na UMC." />
+    <meta property="og:title" content="Formação · Pós em IA (FIAP) e ADS (UMC) · Felipe Soeiro Lopes" />
+    <meta property="og:description" content="Pós-graduação em Inteligência Artificial para Desenvolvedores na FIAP (previsão jan/2027) e Tecnólogo em Análise e Desenvolvimento de Sistemas pela UMC (concluído)." />
     <meta property="og:image" content="https://felipesoeirolopes.github.io/images/felipe-foto.jpg" />
     <meta property="og:url" content="https://felipesoeirolopes.github.io/formacoes.html" />
     <meta property="og:locale" content="pt_BR" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/png" href="images/felpsdevsemfundo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/core.css" />
+    <link rel="stylesheet" href="assets/css/formacoes.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="backdrop" aria-hidden="true"><span class="aurora aurora-1"></span><span class="aurora aurora-2"></span><span class="aurora aurora-3"></span></div>
+  <body data-page="formacoes">
+    <canvas id="scene3d" data-scene="helix" aria-hidden="true"></canvas>
+    <div class="stage-vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="brand">
-          <button class="brand-logo" id="logoSecreta" type="button" aria-label="Abrir FelpsDev Arcade (easter egg)" title="FelpsDev Arcade">
-            <img src="images/felpsdevsemfundo.png" alt="" width="40" height="40" />
-          </button>
-          <a class="brand-text" href="index.html">
-            <strong>Felipe Lopes<span aria-hidden="true">.</span></strong>
-            <small>RPA · FULL STACK · IA</small>
-          </a>
-        </div>
-        <ul class="nav-links">
-            <li class="nav-indicator" role="presentation" aria-hidden="true"></li>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="formacoes.html" aria-current="page">Formações</a></li>
-            <li><a href="experiencia.html">Experiências</a></li>
-            <li><a href="depoimentos.html">Depoimentos</a></li>
-        </ul>
-        <a class="btn btn-primary nav-cta" href="contato.html">Vamos conversar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-panel"><span class="menu-text">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-      </nav>
-    </header>
-
-    <div class="mobile-panel" id="mobile-panel">
-      <ol>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="formacoes.html" aria-current="page">Formações</a></li>
-          <li><a href="experiencia.html">Experiências</a></li>
-          <li><a href="depoimentos.html">Depoimentos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-      </ol>
-      <div class="mobile-foot">
-        <div class="cv-menu">
-              <button class="btn btn-ghost btn-down cv-toggle" type="button" aria-expanded="false" aria-haspopup="dialog">Baixar currículo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-            </div>
-        <div class="socials">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-      </div>
-    </div>
+    <header data-site-header></header>
 
     <main id="conteudo">
-      <section class="page-hero">
+      <!-- HERO -->
+      <section class="page-hero edu-hero" data-hero>
         <div class="container">
-          <span class="eyebrow" data-intro>Educação</span>
-          <h1 class="h-page">Base sólida, <em>olhar no futuro.</em></h1>
-          <p class="lead" data-intro>A base acadêmica que sustenta minha evolução em desenvolvimento de software e inteligência artificial.</p>
-          <div class="page-meta" data-intro><span class="chip">Graduação concluída · ADS</span><span class="chip chip-ai">Pós em IA em andamento</span></div>
+          <span class="index-mark" data-reveal>03 / 06</span>
+          <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Formações</span>
+          <h1 class="display" data-split data-i18n="hero.title">Aprender é parte do <em class="serif">trabalho</em>.</h1>
+          <p class="lead" data-reveal data-delay=".1" data-i18n="hero.lead">Pós-graduação em Inteligência Artificial para Desenvolvedores na FIAP, com conclusão prevista para janeiro de 2027. Tecnólogo em Análise e Desenvolvimento de Sistemas pela UMC, concluído em dezembro de 2025. Aplico essa base no trabalho com agentes de IA, RAG e automação RPA.</p>
+          <div class="chips" data-reveal data-delay=".2">
+            <span class="chip"><span class="dot-live"></span><span data-i18n="hero.chip1">Pós em IA · FIAP · previsão jan 2027</span></span>
+            <span class="chip" data-i18n="hero.chip2">Tecnólogo em ADS · UMC · concluído em dez 2025</span>
+          </div>
         </div>
       </section>
 
-      <section class="section" style="padding-top:0">
+      <!-- LINHA DO TEMPO (momento memorável) -->
+      <section class="section-tight edu-rail-wrap" aria-labelledby="rail-title">
         <div class="container">
-          <div class="timeline">
-            <span class="timeline-progress" aria-hidden="true"></span>
-          <article class="card t-item is-current" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/fiap.png" alt="Logo da FIAP" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                <span class="eyebrow" style="margin-bottom:.6rem">Pós-graduação · Em andamento</span>
-                <h3>Especialização em Inteligência Artificial para Desenvolvedores <span class="t-org">· FIAP</span></h3>
-                <div class="t-date"><span class="badge-now"><span class="dot-live"></span>Em andamento</span><span>Março de 2026 — Janeiro de 2027</span></div>
-              </div>
-            </div>
-            <p class="t-intro">Pós-graduação Lato Sensu focada no desenvolvimento de soluções inteligentes com IA, Machine Learning e modelos generativos aplicados a sistemas, automações e produtos digitais.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Computer Vision</span><span class="tag">LLMs</span><span class="tag">GenAI</span><span class="tag">RAG</span><span class="tag">Cloud (AWS · Azure · GCP)</span></div>
-            <details class="t-details" open>
-              <summary>Conteúdo do curso</summary>
-              <div>
-                <h4>Áreas de estudo</h4>
-                <ul class="t-list cols">
-                  <li>Fundamentos de IA e Machine Learning</li>
-                  <li>Python aplicado à IA</li>
-                  <li>Machine Learning avançado</li>
-                  <li>Processamento de Linguagem Natural (NLP)</li>
-                  <li>Computer Vision (OCR e detecção de objetos)</li>
-                  <li>Inteligência Artificial Generativa (GenAI)</li>
-                  <li>Large Language Models (LLMs)</li>
-                  <li>IA em Cloud (AWS, Azure e GCP)</li>
-                  <li>Engenharia de Prompts, RAG e Fine-tuning</li>
-                  <li>Análise de dados (texto, áudio e vídeo)</li>
-                  <li>Privacidade, segurança da informação e LGPD</li>
-                </ul>
-                <h4>Capacidades desenvolvidas</h4>
-                <ul class="t-list cols">
-                  <li>Desenvolvimento de aplicações inteligentes orientadas a dados</li>
-                  <li>Criação e validação de modelos de Machine Learning</li>
-                  <li>Desenvolvimento de soluções com LLMs e chatbots</li>
-                  <li>Integração de IA em sistemas, APIs e automações</li>
-                  <li>Análise de grandes volumes de dados</li>
-                  <li>Aplicação de IA generativa em cenários reais</li>
-                </ul>
-              </div>
-            </details>
-          </article>
-          <article class="card t-item" data-reveal="left">
-            <div class="t-head">
-              <img class="t-logo" src="images/umc.png" alt="Logo da Universidade de Mogi das Cruzes" width="58" height="58" loading="lazy" />
-              <div class="t-title">
-                <span class="eyebrow" style="margin-bottom:.6rem">Graduação · Concluída</span>
-                <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas <span class="t-org">· Universidade de Mogi das Cruzes</span></h3>
-                <div class="t-date"><span>Fevereiro de 2024 — Dezembro de 2025</span></div>
-              </div>
-            </div>
-            <p class="t-intro">Curso focado no desenvolvimento, manutenção e gestão de sistemas de software.</p>
-            <div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">HTML · CSS</span><span class="tag">POO</span><span class="tag">Git · GitHub</span></div>
-            <details class="t-details">
-              <summary>Conteúdo do curso</summary>
-              <div>
-                <h4>Áreas de estudo</h4>
-                <ul class="t-list cols">
-                  <li>Programação</li>
-                  <li>Banco de Dados</li>
-                  <li>Engenharia de Software</li>
-                  <li>Redes de Computadores</li>
-                  <li>Administração de Sistemas</li>
-                  <li>Programação Orientada a Objetos (POO)</li>
-                  <li>Git e GitHub</li>
-                </ul>
-                <h4>Capacidades desenvolvidas</h4>
-                <ul class="t-list cols">
-                  <li>Desenvolvimento de soluções tecnológicas</li>
-                  <li>Trabalho com diversas linguagens de programação</li>
-                  <li>Gestão de projetos de tecnologia</li>
-                  <li>Administração e configuração de sistemas</li>
-                  <li>Versionamento de código com Git/GitHub</li>
-                </ul>
-                <h4>Tecnologias</h4>
-                <ul class="t-list cols">
-                  <li>Python</li>
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>SQL</li>
-                  <li>Introdução ao PHP</li>
-                  <li>Java</li>
-                  <li>Git/GitHub</li>
-                </ul>
-              </div>
-            </details>
-          </article>
+          <div class="rail-head" data-reveal>
+            <h2 class="h3" id="rail-title" data-i18n="rail.title">Três anos, <em class="serif">duas formações</em>, sempre evoluindo.</h2>
+            <p class="muted" data-i18n="rail.note">Da graduação direto para a especialização.</p>
           </div>
+          <div class="rail card" data-reveal>
+            <div class="rail-years" aria-hidden="true">
+              <span style="--x:0">2024</span><span style="--x:28.57">2025</span><span style="--x:57.14">2026</span><span style="--x:85.71">2027</span>
+            </div>
+            <ol class="rail-track">
+              <li class="rail-bar is-umc" style="--l:2.38; --w:54.76">
+                <span class="rail-fill"></span>
+                <span class="rail-label"><strong>UMC</strong> <span class="mono" data-i18n="rail.umc">fev 2024 – dez 2025</span></span>
+              </li>
+              <li class="rail-bar is-fiap" style="--l:61.9; --w:26.19">
+                <span class="rail-fill"></span>
+                <span class="rail-label"><strong>FIAP</strong> <span class="mono" data-i18n="rail.fiap">mar 2026 – jan 2027</span></span>
+              </li>
+            </ol>
+            <span class="rail-now" id="railNow" aria-hidden="true"><i></i><span class="mono" data-i18n="rail.now">hoje</span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMAÇÃO ACADÊMICA -->
+      <section class="section acad-section" aria-labelledby="acad-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-reveal data-i18n="acad.eyebrow">Formação acadêmica</span>
+            <h2 class="h1" id="acad-title" data-split data-i18n="acad.title">Onde a base <em class="serif">foi construída</em>.</h2>
+          </div>
+
+          <div class="degrees">
+            <!-- FIAP -->
+            <article class="card degree is-current" data-reveal>
+              <div class="degree-side">
+                <span class="degree-num serif" aria-hidden="true">01</span>
+                <img class="degree-logo" src="images/fiap.png" alt="Logo da FIAP, pós-graduação em Inteligência Artificial" data-i18n-attr="alt:fiap.alt" width="72" height="72" loading="lazy" />
+                <span class="eyebrow" data-i18n="fiap.kind">Pós-graduação lato sensu · Especialização</span>
+                <p class="degree-org">FIAP</p>
+                <p class="degree-date mono" data-i18n="fiap.date">mar 2026 – jan 2027 (previsão)</p>
+                <div class="progress" role="img" aria-label="Progresso do curso" data-i18n-attr="aria-label:fiap.progressLabel" data-start="2026-03-01" data-end="2027-01-31">
+                  <div class="progress-top"><span class="badge-now"><span class="dot-live"></span><span data-i18n="fiap.status">Em andamento</span></span><span class="mono progress-pct">—</span></div>
+                  <div class="progress-bar"><span></span></div>
+                </div>
+              </div>
+              <div class="degree-main">
+                <h3 class="degree-title" data-i18n="fiap.title">Pós-graduação em Inteligência Artificial para Desenvolvedores</h3>
+                <p class="degree-intro" data-i18n="fiap.intro">Foco em construir soluções com IA, Machine Learning e modelos generativos aplicados a sistemas, automações e produtos digitais.</p>
+                <p class="degree-applied"><span class="degree-applied-k mono" data-i18n="common.applied">Na prática</span><span data-i18n="fiap.applied">Agentes de IA com LLMs e RAG em Google Cloud e AWS Bedrock na Samsung SDS, e o projeto da pós de classificação de fatores de risco em saúde com Machine Learning (Python, pandas, scikit-learn).</span></p>
+                <div class="chips">
+                  <span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">GenAI</span><span class="chip" data-i18n="map.ai.3">Engenharia de Prompts</span><span class="chip">Fine-tuning</span><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">Cloud (AWS · Azure · GCP)</span>
+                </div>
+                <details class="degree-more" open>
+                  <summary><span data-i18n="common.content">Conteúdo do curso</span><i aria-hidden="true"></i></summary>
+                  <div class="degree-lists">
+                    <div>
+                      <h4 data-i18n="common.areas">Áreas de estudo</h4>
+                      <ul>
+                        <li data-i18n="fiap.a1">Fundamentos de IA e Machine Learning</li>
+                        <li data-i18n="fiap.a2">Python aplicado à IA</li>
+                        <li data-i18n="fiap.a3">Machine Learning avançado</li>
+                        <li data-i18n="fiap.a4">Processamento de Linguagem Natural (NLP)</li>
+                        <li data-i18n="fiap.a5">Computer Vision (OCR e detecção de objetos)</li>
+                        <li data-i18n="fiap.a6">Inteligência Artificial Generativa (GenAI)</li>
+                        <li>Large Language Models (LLMs)</li>
+                        <li data-i18n="fiap.a8">IA em Cloud (AWS, Azure e GCP)</li>
+                        <li data-i18n="fiap.a9">Engenharia de Prompts, RAG e Fine-tuning</li>
+                        <li data-i18n="fiap.a10">Análise de dados (texto, áudio e vídeo)</li>
+                        <li data-i18n="fiap.a11">Privacidade, segurança da informação e LGPD</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 data-i18n="common.skills">Capacidades desenvolvidas</h4>
+                      <ul>
+                        <li data-i18n="fiap.c1">Desenvolvimento de aplicações inteligentes orientadas a dados</li>
+                        <li data-i18n="fiap.c2">Criação e validação de modelos de Machine Learning</li>
+                        <li data-i18n="fiap.c3">Desenvolvimento de soluções com LLMs e chatbots</li>
+                        <li data-i18n="fiap.c4">Integração de IA em sistemas, APIs e automações</li>
+                        <li data-i18n="fiap.c5">Análise de grandes volumes de dados</li>
+                        <li data-i18n="fiap.c6">Aplicação de IA generativa em cenários reais</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <!-- UMC -->
+            <article class="card degree" data-reveal>
+              <div class="degree-side">
+                <span class="degree-num serif" aria-hidden="true">02</span>
+                <img class="degree-logo" src="images/umc.png" alt="Logo da Universidade de Mogi das Cruzes (UMC), Tecnólogo em Análise e Desenvolvimento de Sistemas" data-i18n-attr="alt:umc.alt" width="72" height="72" loading="lazy" />
+                <span class="eyebrow" data-i18n="umc.kind">Graduação · Tecnólogo</span>
+                <p class="degree-org">Universidade de Mogi das Cruzes</p>
+                <p class="degree-date mono" data-i18n="umc.date">fev 2024 – dez 2025</p>
+                <span class="badge-done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="umc.status">Concluída</span></span>
+              </div>
+              <div class="degree-main">
+                <h3 class="degree-title" data-i18n="umc.title">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                <p class="degree-intro" data-i18n="umc.intro">Curso focado em desenvolver, manter e gerir sistemas de software, do código ao banco de dados.</p>
+                <p class="degree-applied"><span class="degree-applied-k mono" data-i18n="common.applied">Na prática</span><span data-i18n="umc.applied">Base para as aplicações com Java Spring Boot, APIs REST, SQL e as automações RPA que desenvolvo em produção.</span></p>
+                <div class="chips">
+                  <span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">HTML · CSS</span><span class="chip" data-i18n="umc.oop">POO</span><span class="chip">Git · GitHub</span>
+                </div>
+                <details class="degree-more">
+                  <summary><span data-i18n="common.content">Conteúdo do curso</span><i aria-hidden="true"></i></summary>
+                  <div class="degree-lists three">
+                    <div>
+                      <h4 data-i18n="common.areas">Áreas de estudo</h4>
+                      <ul>
+                        <li data-i18n="umc.a1">Programação</li>
+                        <li data-i18n="umc.a2">Banco de Dados</li>
+                        <li data-i18n="umc.a3">Engenharia de Software</li>
+                        <li data-i18n="umc.a4">Redes de Computadores</li>
+                        <li data-i18n="umc.a5">Administração de Sistemas</li>
+                        <li data-i18n="umc.a6">Programação Orientada a Objetos (POO)</li>
+                        <li>Git e GitHub</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 data-i18n="common.skills">Capacidades desenvolvidas</h4>
+                      <ul>
+                        <li data-i18n="umc.c1">Desenvolvimento de soluções tecnológicas</li>
+                        <li data-i18n="umc.c2">Trabalho com diversas linguagens de programação</li>
+                        <li data-i18n="umc.c3">Gestão de projetos de tecnologia</li>
+                        <li data-i18n="umc.c4">Administração e configuração de sistemas</li>
+                        <li data-i18n="umc.c5">Versionamento de código com Git/GitHub</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 data-i18n="common.tech">Tecnologias</h4>
+                      <ul>
+                        <li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL</li>
+                        <li data-i18n="umc.t6">Introdução ao PHP</li><li>Java</li><li>Git/GitHub</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICAÇÕES -->
+      <section class="section-tight cert-section" aria-labelledby="cert-title">
+        <div class="container cert-grid">
+          <div class="section-head cert-head">
+            <span class="eyebrow" data-reveal data-i18n="cert.eyebrow">Certificações</span>
+            <h2 class="h1" id="cert-title" data-split data-i18n="cert.title">Validado <em class="serif">no caminho</em>.</h2>
+          </div>
+          <article class="card cert" data-reveal data-tilt="3">
+            <div class="cert-body">
+              <p class="cert-meta mono"><span>FIAP</span><span aria-hidden="true">·</span><span data-i18n="cert.date">Emitida em jun 2026</span></p>
+              <h3 class="cert-name" data-i18n="cert.name">IA para Devs: Trilha PosTech</h3>
+              <p class="cert-desc" data-i18n="cert.desc">Micro-certificação das Fases 1 e 2 da pós em IA: <strong>IA Foundations</strong> e <strong>Evolução da IA</strong>.</p>
+              <div class="chips"><span class="chip" data-i18n="cert.c1">Inteligência artificial</span><span class="chip" data-i18n="cert.c2">Agentes de IA</span><span class="chip">Machine Learning</span></div>
+              <a class="link-arrow cert-link" href="https://www.linkedin.com/in/felipesoeirolopes/details/certifications/" target="_blank" rel="noopener"><span data-i18n="cert.link">Ver no LinkedIn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="cert-seal" aria-hidden="true">
+              <svg class="cert-ring" viewBox="0 0 200 200"><defs><path id="certCircle" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#certCircle" textLength="510" lengthAdjust="spacing" data-i18n="cert.ring">FIAP ✦ POSTECH ✦ IA PARA DEVS ✦ FASES 1 E 2 ✦</textPath></text></svg>
+              <span class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/><path d="m9.5 9 1.7 1.7L14.8 7"/></svg></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- MAPA POR ÁREA -->
+      <section class="section flush-top" aria-labelledby="map-title">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-reveal data-i18n="map.eyebrow">Mapa de estudo</span>
+            <h2 class="h1" id="map-title" data-split data-i18n="map.title">Tudo o que estudei, <em class="serif">por área</em>.</h2>
+            <p class="lead" data-reveal data-i18n="map.lead">As duas formações reorganizadas pelo que importa no dia a dia: onde cada conhecimento entra no meu trabalho.</p>
+          </div>
+
+          <div class="areas" data-reveal="stagger">
+            <article class="card area" data-tilt="4">
+              <div class="area-top"><span class="area-idx mono">A</span><span class="area-src mono">FIAP</span></div>
+              <h3 class="area-title" data-i18n="map.ai.t">Inteligência Artificial</h3>
+              <p class="area-desc" data-i18n="map.ai.d">Modelos, linguagem e visão: o núcleo da pós.</p>
+              <div class="chips">
+                <span class="chip" data-i18n="map.ai.1">Fundamentos de IA e ML</span><span class="chip" data-i18n="map.ai.2">ML avançado</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">OCR</span><span class="chip">GenAI</span><span class="chip">LLMs</span><span class="chip" data-i18n="map.ai.3">Engenharia de Prompts</span><span class="chip">RAG</span><span class="chip">Fine-tuning</span>
+              </div>
+            </article>
+            <article class="card area" data-tilt="4">
+              <div class="area-top"><span class="area-idx mono">B</span><span class="area-src mono">UMC · FIAP</span></div>
+              <h3 class="area-title" data-i18n="map.dev.t">Engenharia de software</h3>
+              <p class="area-desc" data-i18n="map.dev.d">Linguagens, orientação a objetos e versionamento.</p>
+              <div class="chips">
+                <span class="chip" data-i18n="map.dev.1">Programação</span><span class="chip" data-i18n="map.dev.2">Engenharia de Software</span><span class="chip" data-i18n="map.dev.3">POO</span><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">HTML · CSS</span><span class="chip" data-i18n="map.dev.4">Introdução ao PHP</span><span class="chip">Git · GitHub</span>
+              </div>
+            </article>
+            <article class="card area" data-tilt="4">
+              <div class="area-top"><span class="area-idx mono">C</span><span class="area-src mono">UMC · FIAP</span></div>
+              <h3 class="area-title" data-i18n="map.data.t">Dados</h3>
+              <p class="area-desc" data-i18n="map.data.d">Do banco relacional à análise de texto, áudio e vídeo.</p>
+              <div class="chips">
+                <span class="chip" data-i18n="map.data.1">Banco de Dados</span><span class="chip">SQL</span><span class="chip" data-i18n="map.data.2">Análise de dados</span><span class="chip" data-i18n="map.data.3">Texto · áudio · vídeo</span><span class="chip" data-i18n="map.data.4">Grandes volumes de dados</span>
+              </div>
+            </article>
+            <article class="card area" data-tilt="4">
+              <div class="area-top"><span class="area-idx mono">D</span><span class="area-src mono">UMC · FIAP</span></div>
+              <h3 class="area-title" data-i18n="map.infra.t">Cloud, infra e segurança</h3>
+              <p class="area-desc" data-i18n="map.infra.d">Onde os sistemas rodam e como ficam protegidos.</p>
+              <div class="chips">
+                <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">GCP</span><span class="chip" data-i18n="map.infra.1">Redes de Computadores</span><span class="chip" data-i18n="map.infra.2">Administração de Sistemas</span><span class="chip" data-i18n="map.infra.3">Segurança da informação</span><span class="chip">LGPD</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PONTE PARA PROJETOS -->
+      <section class="section-tight edu-bridge">
+        <div class="container">
+          <a class="card bridge" href="projetos.html" data-reveal data-tilt="3">
+            <span class="eyebrow" data-i18n="bridge.eyebrow">Da sala para o código</span>
+            <p class="bridge-text" data-i18n="bridge.text">Teoria só vale quando vira <em class="serif">projeto</em>. Veja o que eu construí com ela.</p>
+            <span class="bridge-cta"><span data-i18n="bridge.cta">Ver projetos</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-big">
-          <h2>Tem um problema difícil? <em>Me conta.</em></h2>
-          <a class="btn btn-primary" href="contato.html">Falar comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-        <div class="footer-grid">
-          <div>
-            <h4>Felipe Soeiro Lopes</h4>
-            <p>Desenvolvedor de IA, RPA e Full Stack. Agentes de IA, automação e dados transformando a forma de trabalhar.</p>
-            <div class="socials" style="margin-top:1.4rem">
-            <a class="social" href="https://github.com/FelipeSoeiroLopes" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-            <a class="social" href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
-            <a class="social" href="mailto:felipesoeiro.contato@outlook.com.br" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></a>
-            <a class="social" href="https://wa.me/5511955558936" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          </div>
-          </div>
-          <div>
-            <h4>Navegação</h4>
-            <nav class="footer-links" aria-label="Rodapé">
-              <a href="index.html">Início</a>
-              <a href="projetos.html">Projetos</a>
-              <a href="formacoes.html">Formações</a>
-              <a href="experiencia.html">Experiências</a>
-              <a href="depoimentos.html">Depoimentos</a>
-              <a href="contato.html">Contato</a>
-            </nav>
-          </div>
-          <div>
-            <h4>Contato</h4>
-            <div class="footer-links">
-              <a href="mailto:felipesoeiro.contato@outlook.com.br">E-mail</a>
-              <a href="https://linkedin.com/in/felipesoeirolopes/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://wa.me/5511955558936" target="_blank" rel="noopener">WhatsApp</a>
-              <a href="path/CV_FELIPESLOPES.pdf" download>Currículo PT-BR (PDF)</a>
-              <a href="path/CV_FELIPESLOPES_EN.pdf" download>Resume English (PDF)</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>© 2026 Felipe Soeiro Lopes — todos os direitos reservados.</p>
-          <p>Feito à mão com HTML, CSS, JavaScript e Motion.</p>
-        </div>
-      </div>
-    </footer>
+    <footer data-site-footer></footer>
 
-    <a href="#conteudo" class="to-top" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
-
-    <script src="vendor/motion.js"></script>
-    <script src="site.js"></script>
+    <script type="application/json" id="i18n-page">
+    {
+      "pt": {
+        "meta.title": "Formação · Pós em IA (FIAP) e ADS (UMC) · Felipe Soeiro Lopes",
+        "meta.description": "Formação de Felipe Soeiro Lopes: Pós-graduação (lato sensu) em Inteligência Artificial para Desenvolvedores na FIAP, com previsão jan/2027 (LLMs, RAG, Machine Learning, NLP), e Tecnólogo em Análise e Desenvolvimento de Sistemas pela UMC, concluído em 2025."
+      },
+      "en": {
+        "meta.title": "Education · Postgraduate in AI (FIAP) & Systems Development (UMC) · Felipe Soeiro Lopes",
+        "meta.description": "Felipe Soeiro Lopes' education: Postgraduate Specialization in Artificial Intelligence for Developers (lato sensu) at FIAP, expected Jan 2027 (LLMs, RAG, Machine Learning, NLP), and an Associate Degree (Technologist) in Systems Analysis and Development from UMC, completed in 2025.",
+        "hero.eyebrow": "Education",
+        "hero.title": "Learning is part of the <em class=\"serif\">job</em>.",
+        "hero.lead": "Postgraduate Specialization in Artificial Intelligence for Developers at FIAP, expected to finish in January 2027. Associate Degree (Technologist) in Systems Analysis and Development from UMC, completed in December 2025. I put this foundation to work building AI agents, RAG and RPA automation.",
+        "hero.chip1": "Postgrad in AI · FIAP · expected Jan 2027",
+        "hero.chip2": "Associate degree, Systems Dev · UMC · completed Dec 2025",
+        "rail.title": "Three years, <em class=\"serif\">two programs</em>, always learning.",
+        "rail.note": "Straight from my degree into a specialization.",
+        "rail.umc": "Feb 2024 – Dec 2025",
+        "rail.fiap": "Mar 2026 – Jan 2027",
+        "rail.now": "today",
+        "acad.eyebrow": "Academic background",
+        "acad.title": "Where the foundation <em class=\"serif\">was laid</em>.",
+        "fiap.alt": "FIAP logo, Postgraduate Specialization in Artificial Intelligence",
+        "fiap.kind": "Postgraduate · Lato sensu specialization",
+        "fiap.date": "Mar 2026 – Jan 2027 (expected)",
+        "fiap.status": "In progress",
+        "fiap.progressLabel": "Course progress",
+        "fiap.title": "Postgraduate Specialization in Artificial Intelligence for Developers",
+        "fiap.intro": "Focused on building solutions with AI, Machine Learning and generative models for systems, automations and digital products.",
+        "common.applied": "In practice",
+        "fiap.applied": "AI agents with LLMs and RAG on Google Cloud and AWS Bedrock at Samsung SDS, plus a postgrad project classifying health risk factors with Machine Learning (Python, pandas, scikit-learn).",
+        "common.content": "Course content",
+        "common.areas": "Fields of study",
+        "common.skills": "Skills developed",
+        "common.tech": "Technologies",
+        "fiap.a1": "AI and Machine Learning fundamentals",
+        "fiap.a2": "Python for AI",
+        "fiap.a3": "Advanced Machine Learning",
+        "fiap.a4": "Natural Language Processing (NLP)",
+        "fiap.a5": "Computer Vision (OCR and object detection)",
+        "fiap.a6": "Generative AI (GenAI)",
+        "fiap.a8": "AI in the cloud (AWS, Azure and GCP)",
+        "fiap.a9": "Prompt engineering, RAG and fine-tuning",
+        "fiap.a10": "Data analysis (text, audio and video)",
+        "fiap.a11": "Privacy, information security and LGPD (Brazil's data protection law)",
+        "fiap.c1": "Building data-driven intelligent applications",
+        "fiap.c2": "Training and validating Machine Learning models",
+        "fiap.c3": "Building solutions with LLMs and chatbots",
+        "fiap.c4": "Integrating AI into systems, APIs and automations",
+        "fiap.c5": "Analyzing large volumes of data",
+        "fiap.c6": "Applying generative AI to real-world scenarios",
+        "umc.alt": "University of Mogi das Cruzes (UMC) logo, Associate Degree in Systems Analysis and Development",
+        "umc.kind": "Undergraduate · Associate degree (Technologist)",
+        "umc.date": "Feb 2024 – Dec 2025",
+        "umc.status": "Completed",
+        "umc.title": "Associate Degree (Technologist) in Systems Analysis and Development",
+        "umc.intro": "A program about building, maintaining and managing software systems, from code to database.",
+        "umc.applied": "The foundation for the Java Spring Boot applications, REST APIs, SQL and production RPA automations I build today.",
+        "umc.oop": "OOP",
+        "umc.a1": "Programming",
+        "umc.a2": "Databases",
+        "umc.a3": "Software Engineering",
+        "umc.a4": "Computer Networks",
+        "umc.a5": "Systems Administration",
+        "umc.a6": "Object-Oriented Programming (OOP)",
+        "umc.c1": "Building technology solutions",
+        "umc.c2": "Working across multiple programming languages",
+        "umc.c3": "Managing technology projects",
+        "umc.c4": "Administering and configuring systems",
+        "umc.c5": "Version control with Git/GitHub",
+        "umc.t6": "Intro to PHP",
+        "cert.eyebrow": "Certifications",
+        "cert.title": "Validated <em class=\"serif\">along the way</em>.",
+        "cert.date": "Issued Jun 2026",
+        "cert.name": "AI for Devs: PosTech Track",
+        "cert.desc": "Micro-certification for Phases 1 and 2 of the AI postgrad program: <strong>AI Foundations</strong> and <strong>Evolution of AI</strong>.",
+        "cert.c1": "Artificial intelligence",
+        "cert.c2": "AI agents",
+        "cert.link": "View on LinkedIn",
+        "cert.ring": "FIAP ✦ POSTECH ✦ AI FOR DEVS ✦ PHASES 1 & 2 ✦",
+        "map.eyebrow": "Study map",
+        "map.title": "Everything I studied, <em class=\"serif\">by area</em>.",
+        "map.lead": "Both programs regrouped by what matters day to day: where each piece of knowledge shows up in my work.",
+        "map.ai.t": "Artificial Intelligence",
+        "map.ai.d": "Models, language and vision: the core of the postgrad.",
+        "map.ai.1": "AI & ML fundamentals",
+        "map.ai.2": "Advanced ML",
+        "map.ai.3": "Prompt engineering",
+        "map.dev.t": "Software engineering",
+        "map.dev.d": "Languages, object orientation and version control.",
+        "map.dev.1": "Programming",
+        "map.dev.2": "Software Engineering",
+        "map.dev.3": "OOP",
+        "map.dev.4": "Intro to PHP",
+        "map.data.t": "Data",
+        "map.data.d": "From relational databases to analyzing text, audio and video.",
+        "map.data.1": "Databases",
+        "map.data.2": "Data analysis",
+        "map.data.3": "Text · audio · video",
+        "map.data.4": "Large-scale data",
+        "map.infra.t": "Cloud, infra and security",
+        "map.infra.d": "Where systems run and how they stay protected.",
+        "map.infra.1": "Computer Networks",
+        "map.infra.2": "Systems Administration",
+        "map.infra.3": "Information security",
+        "bridge.eyebrow": "From classroom to code",
+        "bridge.text": "Theory only counts once it becomes a <em class=\"serif\">project</em>. See what I built with it.",
+        "bridge.cta": "See projects"
+      }
+    }
+    </script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="assets/js/core.js" defer></script>
+    <script type="module" src="assets/js/scene.min.js"></script>
+    <script src="assets/js/formacoes.js" defer></script>
   </body>
 </html>
